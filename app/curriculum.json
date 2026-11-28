@@ -6048,5 +6048,39 @@
     },
     "generatedAt": "2026-11-28T00:36:36.687Z",
     "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0173",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "message",
+    "title": "Nhắn tin trao đổi về việc tối ưu hóa thời gian nghỉ trưa để đọc sách",
+    "context": "Một người nhắn tin cho đồng nghiệp vào buổi trưa để chia sẻ về thói quen đọc sách nhằm nạp lại năng lượng thay vì lướt mạng xã hội.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Instead of mindlessly scrolling through my phone during lunch, I choose to use those quiet minutes to immerse myself in a good book.",
+        "chinese": "与其在午休时无目的地刷手机，我选择利用那些安静的碎片时间沉浸在一本好书里。",
+        "pinyin": "yǔqí zài wǔxiū shí wú mùdì de shuā shǒujī, wǒ xuǎnzé lìyòng nàxiē ānjìng de suìpiàn shíjiān chénjìn zài yī běn hǎo shū lǐ.",
+        "vietnameseReading": "ỷ(3) chí(2) trai(4) uổ(3) xưu(1) sứ(2) ú(2) mu(4) tì(4) tơ soa(1) sẩu(3) chi(1) uổ(3) suản(3) chớ(2) li(4) yống(4) na(4) xiế(1) an(1) chỉng(4) tơ suý(4) pien(4) sứ(2) chiên(1) chân(2) cin(4) trai(4) i(1) pẩn(3) hảo(3) su(1) lỉ(3)",
+        "vietnamese": "Thay vì vô định lướt điện thoại trong giờ nghỉ trưa, tôi chọn tận dụng những phút giây yên tĩnh đó để đắm mình vào một cuốn sách hay."
+      }
+    ],
+    "note": "Cấu trúc 与其 A，我选择 B được dùng để thể hiện sự thay đổi từ thói quen bị động sang việc chủ động thiết lập không gian phát triển cá nhân. Trong tiếng Trung, cụm 无目的地 (vô mục đích) kết hợp với 刷手机 tạo nên hình ảnh lướt mạng vô định rất tự nhiên.",
+    "challenge": "Hãy viết một tin nhắn ngắn gửi bạn bè chia sẻ về một thói quen tích cực bạn chọn làm trong giờ nghỉ trưa thay vì dùng điện thoại.",
+    "grammarFocus": "Sử dụng cấu trúc '与其 A，我选择 B' để thể hiện sự dịch chuyển từ thói quen bị động sang hành động chủ động mang tính xây dựng.",
+    "vocabulary": [
+      "mindlessly scrolling · 无目的地刷手机 · lướt điện thoại vô định",
+      "quiet minutes · 安静的碎片时间 · những phút giây yên tĩnh",
+      "immerse myself · 沉浸在 · đắm mình vào"
+    ],
+    "wish": "Chúc bạn buổi trưa tràn đầy năng lượng, tĩnh tâm và tìm thấy nhiều cảm hứng mới mẻ từ những trang sách.",
+    "nightWish": "Mong đêm nay mang đến cho bạn những giấc mơ êm đềm và một không gian nghỉ ngơi thật trọn vẹn.",
+    "notification": {
+      "english": "Choose quiet reading over scrolling.",
+      "chinese": "用静心阅读代替刷手机。",
+      "vietnamese": "Chọn đọc sách thay vì lướt điện thoại."
+    },
+    "generatedAt": "2026-11-28T22:53:16.562Z",
+    "generator": "gemini-3.5-flash-lite"
   }
 ]
