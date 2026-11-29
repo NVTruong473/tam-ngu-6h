@@ -6082,5 +6082,63 @@
     },
     "generatedAt": "2026-11-28T22:53:16.562Z",
     "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0174",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "dialogue",
+    "title": "Bàn về việc nuôi dưỡng sự tập trung sâu trong không gian làm việc",
+    "context": "Hai đồng nghiệp trao đổi về cách họ duy trì sự tĩnh lặng nội tâm và bảo vệ không gian sáng tạo trước những xao lãng thường ngày.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Instead of letting external chaos derail my focus, I choose to build an invisible shield of absolute quiet.",
+        "chinese": "与其让外部的混乱打乱我的专注，我选择构筑一道绝对安静的无形护盾。",
+        "pinyin": "yǔ qí ràng wài bù de hún luàn dǎ luàn wǒ de zhuān zhù, wǒ xuǎn zé gòu zhù yī dào jué duì ān jìng de wú xíng hù dùn.",
+        "vietnameseReading": "ỷ(3) chí(2) rang(4) uải(4) pu(4) tơ hún(2) loan(4) tả(3) loan(4) uổ(3) tơ chuai(1) chu(4) uổ(3) suản(3) chớ(2) câu(4) chu(4) i(1) tao(4) chié(2) tuy(4) an(1) chỉng(4) tơ ú(2) xíng(2) hù(4) đuân(4)",
+        "vietnamese": "Thay vì để sự hỗn loạn bên ngoài làm chệch hướng sự tập trung của mình, tôi chọn xây dựng một chiếc khiên vô hình bằng sự tĩnh lặng tuyệt đối."
+      },
+      {
+        "speaker": "B",
+        "english": "That sounds wonderfully empowering, whereas most of us simply surrender to the constant tide of interruptions.",
+        "chinese": "听起来极具力量感，而我们大多数人却轻易向源源不断的打扰妥协了。",
+        "pinyin": "tīng qǐ lái jí jù lì liàng gǎn, ér wǒ men dà duō shù rén què qīng yì xiàng yuán yuán bù duàn de dǎ rǎo tuǒ xié le.",
+        "vietnameseReading": "thinh(1) chỉ(3) lai(2) chí(2) chu(4) li(4) liảng(4) cản(3) ơ(2) uổ(3) mần ta(4) tuô(1) su(4) rấn(2) chiết(4) ch'ing(1) i(4) xiang(4) uản(2) uản(2) pu(4) toan(4) tơ tả(3) rao(3) thuô(3) xiế(2) lơ",
+        "vietnamese": "Nghe thật sự trao quyền làm chủ, trong khi phần lớn chúng ta lại dễ dàng đầu hàng trước dòng gián đoạn không dứt."
+      },
+      {
+        "speaker": "A",
+        "english": "It is simply a matter of shifting your perspective from passive defense to deliberate autonomy.",
+        "chinese": "这不过是将视角从被动防御转变为刻意自主的问题。",
+        "pinyin": "zhè bù guò shì jiāng shì jiǎo cóng bèi dòng fáng yù zhuǎn biàn wéi kè yì zì zhǔ de wèn tí.",
+        "vietnameseReading": "chè(4) pu(4) cuô(4) sứ(4) ciang(1) sứ(4) chảo(3) chỏng(2) pây(4) tòng(4) pháng(2) uy(4) chuản(3) piên(4) uấy(2) khè(4) i(4) tư(4) chủ(3) tơ uên(4) thí(2)",
+        "vietnamese": "Đó đơn giản là vấn đề chuyển dịch góc nhìn từ phòng thủ bị động sang sự tự chủ có chủ đích."
+      },
+      {
+        "speaker": "B",
+        "english": "A timely reminder that our mental sanctuary is always ours to protect.",
+        "chinese": "这是一个及时的提醒，告诉我们内心的庇护所始终属于我们自己去守护。",
+        "pinyin": "zhè shì yī gè jí shí de tí xǐng, gào sù wǒ men nèi xīn de bì hù suǒ shǐ zhōng shǔ yú wǒ men zì jǐ qù shǒu hù.",
+        "vietnameseReading": "chè(4) sứ(4) i(1) cợ(4) chí(2) sứ(2) tơ thí(2) xỉnh(3) cao(4) su(4) uổ(3) mần nhây(4) xin(1) tơ pỉ(4) hù(4) suổ(3) chỉ(3) trung(1) su(3) ý(2) uổ(3) mần tư(4) chỉ(3) chiệu(4) sẩu(3) hù(4)",
+        "vietnamese": "Đó là một lời nhắc nhở kịp thời rằng chốn trú ẩn tinh thần luôn thuộc về quyền bảo vệ của chính chúng ta."
+      }
+    ],
+    "note": "Cấu trúc 与其 A，我选择 B được dùng để diễn tả sự dịch chuyển từ việc ứng phó bị động sang lựa chọn hành động chủ động mang tính kiến tạo.",
+    "challenge": "Hãy viết hoặc nói một đoạn ngắn bằng tiếng Trung chia sẻ cách bạn tự bảo vệ sự tập trung của mình trong giờ làm việc.",
+    "grammarFocus": "Sử dụng cấu trúc 与其 A，我选择 B kết hợp với cụm từ chỉ trạng thái để nhấn mạnh sự tự chủ.",
+    "vocabulary": [
+      "invisible shield · 无形护盾 · khiên vô hình",
+      "constant tide · 源源不断 · dòng liên tục",
+      "deliberate autonomy · 刻意自主 · sự tự chủ có chủ đích"
+    ],
+    "wish": "Mong rằng màn đêm buông xuống sẽ mang lại cho bạn những phút giây thư thái và một không gian tâm hồn thật trọn vẹn.",
+    "nightWish": "Khép lại một ngày nhiều suy ngẫm, chúc bạn chìm vào giấc ngủ sâu trong sự bình yên và những giấc mơ dịu dàng.",
+    "notification": {
+      "english": "Build an invisible shield of quiet.",
+      "chinese": "构筑绝对安静的无形护盾。",
+      "vietnamese": "Xây dựng khiên vô hình bằng sự tĩnh lặng."
+    },
+    "generatedAt": "2026-11-29T23:17:58.109Z",
+    "generator": "gemini-3.5-flash-lite"
   }
 ]
