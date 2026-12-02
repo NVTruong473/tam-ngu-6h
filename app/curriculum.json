@@ -6258,5 +6258,39 @@
     },
     "generatedAt": "2026-12-01T07:52:35.256Z",
     "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0178",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "sentence",
+    "title": "Bàn về việc duy trì thói quen viết hồi ức ngắn gọn trước khi ngủ",
+    "context": "Chia sẻ về phương pháp tổng kết ngày cũ để tạo sự bình yên trong tâm trí.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Rather than letting the day fade away into a blur, I prefer capturing three grateful moments in my journal.",
+        "chinese": "与其让这一天在模糊中逝去，我更倾向于在日记里捕捉三个感激的瞬间。",
+        "pinyin": "Yǔqí ràng zhè yī tiān zài móhū zhōng shìqù, wǒ gèng qīngxiàng yú zài rìjì lǐ bǔzhuō sān gè gǎnjī de shùnjiān.",
+        "vietnameseReading": "ỷ(3) chí(2) rang(4) chè(4) i(1) thêm(1) trai(4) mố(2) hú(1) trung(1) sứ(4) chiệu(4) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) trai(4) rư(4) chi(4) lỉ(3) bủ(3) truô(1) san(1) cợ(4) cản(3) chi(1) tơ suấn(4) chiên(1)",
+        "vietnamese": "Thay vì để ngày trôi qua trong mờ ảo, tôi thích ghi lại ba khoảnh khắc biết ơn vào nhật ký hơn."
+      }
+    ],
+    "note": "Cấu trúc 与其 A，更倾向于 B dùng để biểu thị sự so sánh lựa chọn phương án thay thế tối ưu và tinh tế hơn.",
+    "challenge": "Hãy viết một đoạn ngắn bằng tiếng Trung chia sẻ về thói quen tổng kết ba điều tốt đẹp trước khi đi ngủ.",
+    "grammarFocus": "Cấu trúc so sánh lựa chọn 与其 A，更倾向于 B",
+    "vocabulary": [
+      "Rather than · 与其 · thay vì",
+      "Fade away · 逝去 · trôi qua",
+      "Grateful moments · 感激的瞬间 · khoảnh khắc biết ơn"
+    ],
+    "wish": "Chúc bạn một buổi sáng tràn đầy năng lượng, luôn giữ được sự tĩnh tại và chọn lựa những điều tuyệt vời nhất cho bản thân.",
+    "nightWish": "Khép lại một ngày dài với sự bình yên trọn vẹn, chúc bạn chìm vào giấc ngủ sâu và đón những giấc mơ ngọt ngào.",
+    "notification": {
+      "english": "Capture three grateful moments today.",
+      "chinese": "在日记里捕捉感激的瞬间。",
+      "vietnamese": "Lưu giữ những khoảnh khắc biết ơn."
+    },
+    "generatedAt": "2026-12-02T14:31:22.941Z",
+    "generator": "gemini-3.5-flash-lite"
   }
 ]
