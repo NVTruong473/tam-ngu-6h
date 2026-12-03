@@ -6292,5 +6292,132 @@
     },
     "generatedAt": "2026-12-02T14:31:22.941Z",
     "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0179",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "message",
+    "title": "Nhắn tin trao đổi về việc tối ưu hóa khung giờ làm việc buổi trưa",
+    "context": "Nhắn tin cho đồng nghiệp về việc tận dụng không gian yên tĩnh sau bữa trưa để xử lý công việc cần sự tập trung cao.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Rather than dealing with complex analysis while the office is still noisy, I prefer using this quiet noon hour to tackle deep tasks.",
+        "chinese": "与其在办公室依然喧闹时处理复杂分析，我更倾向于利用这段安静的午间来攻克深层任务。",
+        "pinyin": "yǔqí zài bàngōngshì yīrán xuānnào shí chǔlǐ fùzá fēnxī, wǒ gèng qīngxiàng yú lìyòng zhè duàn ānjìng de wǔjiān lái gōngkè shēncéng rènwu.",
+        "vietnameseReading": "ỷ(3) chí(2) trai(4) ban(4) công(1) sứ(4) i(1) ran(2) suản(1) nào(4) sứ(2) chu(3) lỉ(3) phu(4) trá(2) phân(1) xế(1) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) li(4) yống(4) chè(4) toan(4) an(1) chỉng(4) tơ uổ(3) chiên(1) lai(2) công(1) khè(4) sên(1) xâng(2) rần(4) uổ",
+        "vietnamese": "Thay vì xử lý phân tích phức tạp khi văn phòng còn ồn ào, tôi thích tận dụng khoảng thời gian trưa yên tĩnh này để giải quyết các nhiệm vụ chuyên sâu."
+      }
+    ],
+    "note": "Cấu trúc 与其 A，更倾向于 B dùng để diễn tả sự so sánh lựa chọn phương án thay thế tối ưu hơn, giúp làm nổi bật việc chủ động quản lý năng lượng cá nhân.",
+    "challenge": "Hãy viết hoặc nói một câu bằng tiếng Trung sử dụng cấu trúc 与其...更倾向于... để chia sẻ về thói quen làm việc của bạn.",
+    "grammarFocus": "Sử dụng cấu trúc so sánh lựa chọn 与其 A，更倾向于 B để chỉ ra phương án hành động tối ưu.",
+    "vocabulary": [
+      "Rather than · 与其 · Thay vì",
+      "Analysis · 分析 · Phân tích",
+      "Quiet noon hour · 安静的午间 · Giờ trưa yên tĩnh",
+      "Deep tasks · 深层任务 · Nhiệm vụ chuyên sâu"
+    ],
+    "wish": "Chúc bạn có một buổi trưa thật tĩnh lặng, sạc đầy năng lượng để tiếp tục bứt phá với những ý tưởng sáng tạo trong phần sau của ngày.",
+    "nightWish": "Khép lại một ngày làm việc với sự bình yên trọn vẹn, chúc bạn chìm vào giấc ngủ sâu và đón bình minh ngày mai với tâm thế nhẹ nhàng nhất.",
+    "notification": {
+      "english": "Using quiet noon hours for deep focus.",
+      "chinese": "利用安静午间攻克深层任务。",
+      "vietnamese": "Tận dụng giờ trưa yên tĩnh để tập trung."
+    },
+    "generatedAt": "2026-12-03T18:58:03.321Z",
+    "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0180",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "dialogue",
+    "title": "Bàn về thói quen ngắm nhìn thành phố lên đèn từ ban công",
+    "context": "Hai đồng nghiệp đứng ở ban công văn phòng vào buổi tối, chia sẻ cảm giác ngắm nhìn khung cảnh thành phố chuyển sang rực rỡ.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Rather than rushing straight back into the subway crowd, I prefer pausing here to watch the city lights ignite.",
+        "chinese": "与其急着扎回地铁的人潮中，我更倾向于在这里驻足片刻，看城市灯火次第亮起。",
+        "pinyin": "Yǔqí jízhe zhā huí dìtiě de réncháo zhōng, wǒ gèng qīngxiàng yú zài zhèlǐ zhùzú piànkè, kàn chéngshì dēnghuǒ cìdì liàng qǐ.",
+        "vietnameseReading": "ỷ(3) chí(2) chí(2) chơ cha(1) huây(2) tì(4) tẻ(3) tơ rấn(2) chao(2) trung(1) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) trai(4) chè(4) lỉ(3) chu(4) chu(2) pien(4) khè(4) khan(4) chấng(2) sứ(4) đẩy(1) huỏ(3) cì(4) tì(4) liảng(4) chỉ(3)",
+        "vietnamese": "Thay vì lao ngay vào dòng người chen chúc ở tàu điện ngầm, tôi thích dừng chân ở đây một lát để ngắm nhìn đèn thành phố lần lượt thắp sáng."
+      },
+      {
+        "speaker": "B",
+        "english": "That is so peaceful, whereas my usual habit is just sprinting home while checking urgent evening emails.",
+        "chinese": "这真是太宁静了，而我通常的习惯是一边查看紧急晚间邮件一边狂奔回家。",
+        "pinyin": "Zhè zhēnshi tài níngjìng le, ér wǒ tōngcháng de xíguàn shì yìbiān chákàn jǐnjí wǎnjiān yóujiàn yìbiān kuángbēn huí jiā.",
+        "vietnameseReading": "chè(4) chên(1) sứ thai(4) ninh(2) chỉng(4) lơ ơ(2) uổ(3) thong(1) chang(2) tơ si(2) cuản(4) sứ(4) i(4) pien(1) chá(2) khan(4) chín(3) chí(2) uản(3) chiên(1) iêu(2) chiên(4) i(4) pien(1) cuạng(2) pẩn(1) huây(2) chia(1)",
+        "vietnamese": "Thật là yên bình làm sao, trong khi thói quen thường ngày của tôi là vừa kiểm tra email công việc tối khẩn cấp vừa chạy thục mạng về nhà."
+      },
+      {
+        "speaker": "A",
+        "english": "It is simply a matter of claiming a quiet pause to let our frazzled minds decompress.",
+        "chinese": "这纯粹是给自己留一段安静的停顿，好让疲惫的思绪得以舒缓的一个过程。",
+        "pinyin": "Zhè chúncuì shì gěi zìjǐ liú yíduàn ānjìng de tíngdùn, hǎo ràng píbèi de sīxù děiyǐ shūhuǎn de yí gè guòchéng.",
+        "vietnameseReading": "chè(4) chuân(2) chuy(4) sứ(4) cẩy(3) tư(4) chỉ(3) liu(2) y(2) toan(4) an(1) chỉng(4) tơ thính(2) đuân(4) hảo(3) rang(4) pi(2) pây(4) tơ sư(1) sy(4) đẻ(3) ỉ(3) su(1) huan(3) tơ y(2) cợ(4) cuô(4) chấng(2)",
+        "vietnamese": "Đó thuần túy là việc tự dành cho mình một khoảng lặng yên tĩnh để tâm trí mệt mỏi được thả lỏng."
+      },
+      {
+        "speaker": "B",
+        "english": "A gentle reminder that we always have the power to step off the fast treadmill.",
+        "chinese": "这是一个善意的提醒，告诉我们永远有能力从快节奏的转轮上抽身下来。",
+        "pinyin": "Zhè shì yí gè shànyì de tíxǐng, gàosù wǒmen yǒngyuǎn yǒu nénglì cóng kuài jiézòu de zhuǎnlún shàng chōushēn xiàlái.",
+        "vietnameseReading": "chè(4) sứ(4) y(2) cợ(4) sân(4) i(4) tơ thí(2) xỉnh(3) cao(4) su(4) uổ(3) mần yỏng(3) iuển(3) iểu(3) nẻng(2) li(4) chỏng(2) khuải(4) ciế(2) dẩu(4) tơ chuản(3) luân(2) sang(4) châu(1) sên(1) xia(4) lai(2)",
+        "vietnamese": "Đó là một lời nhắc nhở nhẹ nhàng rằng chúng ta luôn có khả năng bước xuống guồng quay hối hả."
+      }
+    ],
+    "note": "Cấu trúc 与其 A，更倾向于 B dùng để so sánh hai phương án và thể hiện sự ưu tiên rõ ràng cho phương án tích cực hơn. Trong tiếng Trung, cụm từ '与...相比' hoặc '与其' giúp định hình tư duy lựa chọn chủ động rất hay dùng trong văn phong công sở và đời sống.",
+    "challenge": "Hãy thu âm đoạn hội thoại ngắn bằng tiếng Trung chia sẻ về thói quen ngắm cảnh buổi tối của bạn, chú ý ngữ điệu tự nhiên giữa hai người.",
+    "grammarFocus": "Cấu trúc 与其 A，更倾向于 B dùng để biểu thị sự so sánh lựa chọn phương án thay thế hữu ích hơn.",
+    "vocabulary": [
+      "city lights · 城市灯火 · đèn thành phố",
+      "urgent emails · 紧急邮件 · email khẩn cấp",
+      "fast treadmill · 快节奏的转轮 · guồng quay hối hả"
+    ],
+    "wish": "Mong ánh đèn thành phố ngoài kia xoa dịu mọi mệt mỏi, chúc bạn có một buổi tối thật tĩnh lặng và an yên.",
+    "nightWish": "Khép lại những bộn bề ngày dài, chúc bạn chìm vào giấc ngủ sâu với những giấc mơ nhẹ nhàng và tươi đẹp nhất.",
+    "notification": {
+      "english": "Pause to watch the city lights ignite",
+      "chinese": "看城市灯火次第亮起",
+      "vietnamese": "Dừng chân ngắm nhìn đèn thành phố"
+    },
+    "generatedAt": "2026-12-03T19:00:25.090Z",
+    "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0181",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "sentence",
+    "title": "Bàn về việc thiết lập khoảng không gian yên tĩnh trước guồng quay buổi sáng",
+    "context": "Một góc nhỏ yên tĩnh vào buổi sáng sớm, trước khi dòng chảy thông tin và công việc ập đến.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Rather than letting the morning news feeds dictate my mental bandwidth, I prefer carving out ten minutes of silent contemplation.",
+        "chinese": "与其让早间的新闻资讯左右我的心理带宽，我更倾向于腾出十分钟进行静心沉思。",
+        "pinyin": "yǔ qí ràng zǎo jiān de xīn wén zī xùn zuǒ yòu wǒ de xīn lǐ dài kuān, wǒ gèng qīng xiàng yú téng chū shí fēn zhōng jìn xíng jìng xīn chén sī.",
+        "vietnameseReading": "ỷ(3) chí(2) rang(4) tảo(3) chiên(1) tơ xin(1) uấn(2) trư(1) xuân(4) cuốc(3) iêu(4) uổ(3) tơ xin(1) lỉ(3) đai(4) khuân(1) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) thâng(2) chu(1) sứ(2) phân(1) trung(1) cin(4) xíng(2) chỉng(4) xin(1) chân(2) sư(1)",
+        "vietnamese": "Thay vì để các bản tin buổi sáng chi phối băng thông tâm lý của mình, tôi thích dành ra mười phút để tĩnh tâm suy ngẫm hơn."
+      }
+    ],
+    "note": "Bài học này làm sâu sắc thêm cấu trúc so sánh lựa chọn 与其 A，更倾向于 B. Điểm tinh tế trong tiếng Trung là dùng cụm từ '心理带宽' (băng thông tâm lý) để diễn đạt khái niệm dung lượng chú ý của não bộ, tương đương với 'mental bandwidth' trong tiếng Anh. Cấu trúc này giúp người học tự tin từ bỏ thói quen phản ứng bị động.",
+    "challenge": "Hãy ghi âm lại câu nói trên và chia sẻ cách bạn bảo vệ buổi sáng của mình khỏi sự chi phối của thông tin số trong vòng 1 phút.",
+    "grammarFocus": "Sử dụng cấu trúc so sánh lựa chọn 与其 A，更倾向于 B kết hợp với cụm từ chỉ trạng thái tinh thần để thể hiện sự chủ động.",
+    "vocabulary": [
+      "mental bandwidth · 心理带宽 · băng thông tâm lý",
+      "silent contemplation · 静心沉思 · tĩnh tâm suy ngẫm",
+      "morning news feeds · 早间新闻资讯 · bản tin buổi sáng"
+    ],
+    "wish": "Chúc bạn khởi đầu ngày mới với một tâm trí thật trong trẻo, tự tay vun đắp cho mình những khoảng lặng bình yên và vững vàng trước mọi guồng quay.",
+    "nightWish": "Mong rằng khi màn đêm buông xuống, mọi bộn bề đều lùi lại phía sau để nhường chỗ cho những giấc mơ êm đềm và sự nghỉ ngơi trọn vẹn.",
+    "notification": {
+      "english": "Protect your morning focus from noise.",
+      "chinese": "守护清晨专注，远离外界喧嚣。",
+      "vietnamese": "Bảo vệ sự tập trung buổi sáng của bạn."
+    },
+    "generatedAt": "2026-12-03T19:00:56.548Z",
+    "generator": "gemini-3.5-flash-lite"
   }
 ]
