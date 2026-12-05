@@ -6513,5 +6513,125 @@
     },
     "generatedAt": "2026-12-05T00:05:31.207Z",
     "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0184",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "sentence",
+    "title": "Bàn về việc thiết lập thói quen đọc sách buổi sáng thay vì lướt mạng",
+    "context": "Một góc nhỏ yên bình bên ly trà nóng, lựa chọn từ bỏ thói quen lướt điện thoại vô định để nạp năng lượng trí tuệ buổi sáng.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Rather than letting morning headlines scatter my focus, I prefer starting the day by absorbing pages of profound wisdom.",
+        "chinese": "与其让早间头条涣散我的注意力，我更倾向于通过汲取深邃智慧的书页来开启新的一天。",
+        "pinyin": "Yǔqí ràng zǎojiān tóutiáo huànsàn wǒ de zhùyì lì, wǒ gèng qīngxiàng yú tōngguò jíqǔ shēnsuì zhìhuì de shūyè lái kāiqǐ xīn de yītiān.",
+        "vietnameseReading": "ỷ(3) chí(2) rang(4) tảo(3) chiên(1) thâu(2) thiáo(2) hoản(4) san(4) uổ(3) tơ chu(4) i(4) li(4) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) thong(1) cuô(4) chí(2) chủ(3) sên(1) suý(4) trư(4) huây(4) tơ su(1) yê(4) lai(2) khai(1) chỉ(3) xin(1) tơ i(1) thêm(1)",
+        "vietnamese": "Thay vì để những tiêu đề buổi sáng làm phân tán sự tập trung, tôi thích bắt đầu ngày mới bằng việc hấp thụ những trang sách trí tuệ sâu sắc."
+      }
+    ],
+    "note": "Cấu trúc 与其 A，更倾向于 B dùng để thể hiện sự so sánh lựa chọn phương án thay thế tối ưu hơn, từ bỏ thói quen bị động sang hành động chủ động.",
+    "challenge": "Hãy viết một đoạn ngắn 2 câu bằng tiếng Anh mô tả thói quen buổi sáng mới của bạn thay thế cho việc cầm điện thoại.",
+    "grammarFocus": "Sử dụng cấu trúc so sánh lựa chọn 与其 A，更倾向于 B",
+    "vocabulary": [
+      "Rather than · 与其 · Thay vì",
+      "Headlines · 头条 · Tiêu đề",
+      "Profound wisdom · 深邃智慧 · Trí tuệ sâu sắc"
+    ],
+    "wish": "Chúc bạn buổi sáng tràn đầy năng lượng, tự tay thiết lập những khoảng không gian yên bình và giá trị cho riêng mình.",
+    "nightWish": "Khép lại một ngày dài với sự bình yên trọn vẹn, để tâm trí được nghỉ ngơi và tái tạo nguồn cảm hứng mới cho ngày mai.",
+    "notification": {
+      "english": "Choose wisdom over morning noise.",
+      "chinese": "以智慧取代早晨的喧嚣。",
+      "vietnamese": "Chọn trí tuệ thay vì ồn ào buổi sáng."
+    },
+    "generatedAt": "2026-12-05T23:19:09.882Z",
+    "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0185",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "message",
+    "title": "Bàn về việc sắp xếp không gian làm việc tối giản vào buổi trưa",
+    "context": "Một người chia sẻ về cách tối ưu hóa bàn làm việc để tái tạo năng lượng vào giờ nghỉ trưa.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Rather than cluttering my desk with random paperwork during the lunch hour, I prefer keeping the surface entirely clear to invite mental space.",
+        "chinese": "与其在午休时间把桌子堆满杂乱的文件，我更倾向于保持桌面完全整洁以留出心理空间。",
+        "pinyin": "Yǔqí zài wǔxiū shíjiān bǎ zhuōzi duī mǎn záluàn de wénjiàn, wǒ gèng qīngxiàng yú bǎochí zhuōmiàn wánquán zhěngjié yǐ liú chū xīnlǐ kōngjiān.",
+        "vietnameseReading": "ỷ(3) chí(2) trai(4) uổ(3) xưu(1) sứ(2) chiên(1) bả(3) truô(1) tư tuy(1) mản(3) trá(2) loan(4) tơ uấn(2) chiên(4) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) bả(3) chí(2) truô(1) mien(4) oản(2) chuán(2) chẩng(3) ciế(2) ỉ(3) liu(2) chu(1) xin(1) lỉ(3) khổng(1) chiên(1)",
+        "vietnamese": "Thay vì chất đống tài liệu lộn xộn lên bàn trong giờ nghỉ trưa, tôi thích giữ cho mặt bàn hoàn toàn trống trải để tạo khoảng trống tinh thần."
+      }
+    ],
+    "note": "Cấu trúc 与其 A，更倾向于 B dùng để so sánh hai phương án và đưa ra lựa chọn tối ưu hơn. Trong tiếng Trung, cụm từ kết hợp bǎ... duī mǎn nhấn mạnh hành động tác động và kết quả lấp đầy, trong khi tiếng Anh dùng cấu trúc clutter... with...",
+    "challenge": "Hãy viết hoặc nói một câu bằng cả tiếng Anh và tiếng Trung về một không gian hoặc đồ vật giúp bạn lấy lại sự tập trung vào buổi trưa.",
+    "grammarFocus": "Cấu trúc so sánh lựa chọn 与其 A，更倾向于 B",
+    "vocabulary": [
+      "lunch hour · 午休时间 · giờ nghỉ trưa",
+      "clutter · 堆满 · chất đống",
+      "mental space · 心理空间 · không gian tinh thần"
+    ],
+    "wish": "Chúc bạn có một buổi trưa thật tĩnh lặng và tìm lại được nguồn năng lượng trong trẻo cho phần còn lại của ngày.",
+    "nightWish": "Mong rằng màn đêm sẽ ôm ấp những mệt mỏi của bạn, mang lại cho bạn một giấc ngủ thật sâu và bình yên.",
+    "notification": {
+      "english": "Keep your desk clear for mental space.",
+      "chinese": "保持桌面整洁以留出空间。",
+      "vietnamese": "Giữ mặt bàn gọn gàng để tạo không gian."
+    },
+    "generatedAt": "2026-12-05T23:20:20.541Z",
+    "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0186",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "dialogue",
+    "title": "Bàn về việc tận hưởng khoảnh khắc tĩnh lặng trước khi chìm vào giấc ngủ",
+    "context": "Hai người bạn trò chuyện vào buổi tối muộn về cách họ rũ bỏ những bộn bề trong ngày để tìm lại sự bình yên trước giờ nghỉ ngơi.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Rather than letting the day's lingering anxiety accompany me to bed, I prefer listening to the gentle sound of night rain.",
+        "chinese": "与其让白天的残留焦虑陪我入睡，我更倾向于聆听夜雨的轻柔沙沙声。",
+        "pinyin": "Yǔqí ràng báitiān de cánliú jiāolǜ péi wǒ rùshuì, wǒ gèng qīngxiàng yú língtīng yèyǔ de qīngróu shāshā shēng.",
+        "vietnameseReading": "ỷ(3) chí(2) rang(4) bài(2) thêm(1) tơ can(2) liu(2) chia(1) lu(4) phây(2) uổ(3) rú(4) suấy(4) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) lứng(2) thinh(1) yê(4) ỷ(3) tơ ch'ing(1) râu(2) xa(1) xa(1) sâng(1)",
+        "vietnamese": "Thay vì để những lo âu còn sót lại trong ngày theo tôi vào giấc ngủ, tôi thích lắng nghe âm thanh dịu dàng của cơn mưa đêm hơn."
+      },
+      {
+        "speaker": "B",
+        "english": "That sounds wonderfully soothing, whereas my old habit was staring blankly at glowing screens until midnight.",
+        "chinese": "听起来极其舒缓，而我过去的习惯却是双眼呆滞地盯着发光的屏幕直到半夜。",
+        "pinyin": "Tīng qǐlái jíqí shūhuǎn, ér wǒ guòqù de xíguàn què shì shuāngyǎn dāizhì de dīngzhe fāguāng de píngmù zhídào bànyè.",
+        "vietnameseReading": "thinh(1) chỉ(3) lai(2) chí(2) chí(2) su(1) huan(3) ơ(2) uổ(3) cuô(4) chiệu(4) tơ si(2) cuản(4) chiết(4) sứ(4) soang(1) dản(3) đai(1) trư(4) tơ tìng(1) chơ pha(1) cuang(1) tơ pính(2) mu(4) chí(2) tao(4) ban(4) yê(4)",
+        "vietnamese": "Nghe có vẻ vô cùng dễ chịu, trong khi thói quen cũ của tôi lại là cứ trân trân nhìn vào màn hình phát sáng cho đến nửa đêm."
+      },
+      {
+        "speaker": "A",
+        "english": "It is simply a matter of trading digital noise for natural quiet so our souls can finally exhale.",
+        "chinese": "这纯粹是用数字噪音换取天然宁静的过程，好让我们的灵魂终于得以呼出一口气。",
+        "pinyin": "Zhè chúncuì shì yòng shùzì zàoyīn huànqǔ tiānrán níngjìng de guòchéng, hǎo ràng wǒmen de línghún zhōngyú déyǐ hūchū yī kǒu qì.",
+        "vietnameseReading": "chè(4) chuân(2) chuy(4) sứ(4) yống(4) su(4) tư(4) tảo(4) y(1) hoản(4) chủ(3) thêm(1) ran(2) ninh(2) chỉng(4) tơ cuô(4) chấng(2) hảo(3) rang(4) uổ(3) mần tơ lứng(2) hún(2) trung(1) ý(2) tơ(2) ỉ(3) hú(1) chu(1) i(1) cấu(3) chỉ(4)",
+        "vietnamese": "Đó đơn giản là việc đánh đổi tiếng ồn kỹ thuật số lấy sự tĩnh lặng tự nhiên để tâm hồn chúng ta cuối cùng được thở phào nhẹ nhõm."
+      }
+    ],
+    "note": "Cấu trúc so sánh lựa chọn 与其 A，更倾向于 B được sử dụng để nhấn mạnh việc từ bỏ thói quen không tốt và chủ động chọn phương án thay thế mang tính chữa lành cao hơn.",
+    "challenge": "Hãy viết một đoạn ngắn bằng tiếng Trung kể về việc bạn chọn làm gì để thư giãn trong mười phút trước khi đi ngủ.",
+    "grammarFocus": "Cấu trúc so sánh lựa chọn 与其 A，更倾向于 B",
+    "vocabulary": [
+      "Rather than · 与其 · Thay vì",
+      "Anxiety · 焦虑 · Lo âu",
+      "Night rain · 夜雨 · Mưa đêm",
+      "Digital noise · 数字噪音 · Tiếng ồn kỹ thuật số",
+      "Soul · 灵魂 · Tâm hồn"
+    ],
+    "wish": "Mong bạn khép lại ngày dài với sự bình yên trọn vẹn, để những giấc mơ đẹp ôm ấp tâm hồn bạn.",
+    "nightWish": "Chúc bạn có một giấc ngủ thật sâu, buông bỏ mọi bộn bề và thức dậy với nụ cười rạng rỡ.",
+    "notification": {
+      "english": "Choosing night rain over digital noise.",
+      "chinese": "宁听夜雨不听数字噪音。",
+      "vietnamese": "Lắng nghe mưa đêm thay vì tiếng ồn."
+    },
+    "generatedAt": "2026-12-05T23:22:55.229Z",
+    "generator": "gemini-3.5-flash-lite"
   }
 ]
