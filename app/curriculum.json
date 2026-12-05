@@ -6419,5 +6419,99 @@
     },
     "generatedAt": "2026-12-03T19:00:56.548Z",
     "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0182",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "message",
+    "title": "Bàn về việc duy trì phong độ làm việc hiệu quả trong khung giờ chiều",
+    "context": "Nhắn tin chia sẻ kinh nghiệm vượt qua cơn buồn ngủ và sự mệt mỏi giữa giờ làm việc buổi chiều.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Rather than fighting off the afternoon slump with another sugary coffee, I prefer stepping outside for a brisk five-minute walk.",
+        "chinese": "与其靠又一杯含糖咖啡来硬抗午后困意，我更倾向于出门快走五分钟。",
+        "pinyin": "Yǔqí kào yòu yì bēi hán táng kāfēi lái yìng kàng wǔhòu kùnyì, wǒ gèng qīngxiàng yú chūmén kuài zǒu wǔ fēnzhōng.",
+        "vietnameseReading": "ỷ(3) chí(2) khảo(4) iêu(4) i(4) bê(1) hán(2) tháng(2) kha(1) phây(1) lai(2) ying(4) khang(4) uổ(3) hâu(4) khuân(4) i(4) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) chu(1) mớn(2) khuải(4) dẩu(3) uổ(3) phân(1) trung(1)",
+        "vietnamese": "Thay vì chống chọi lại cơn buồn ngủ buổi chiều bằng một cốc cà phê ngọt khác, tôi thích ra ngoài đi bộ nhanh năm phút hơn."
+      }
+    ],
+    "note": "Cấu trúc 与其 A，更倾向于 B được dùng để so sánh và thể hiện sự ưu tiên lựa chọn phương án tối ưu hơn. Trong tiếng Anh, cấu trúc 'Rather than A, I prefer B' chuyển tải sắc thái tương đương. Câu tiếng Trung sử dụng từ '硬抗' (cố chịu đựng) để làm nổi bật sự khác biệt giữa cách phản ứng bị động và chủ động.",
+    "challenge": "Hãy viết một đoạn tin nhắn ngắn chia sẻ bí quyết giữ vững năng lượng và sự tập trung vào mỗi buổi chiều làm việc.",
+    "grammarFocus": "Sử dụng cấu trúc 与其 A，更倾向于 B để so sánh lựa chọn phương án thay thế hữu ích hơn.",
+    "vocabulary": [
+      "afternoon slump · 午后困意 · cơn buồn ngủ buổi chiều",
+      "sugary coffee · 含糖咖啡 · cà phê có đường",
+      "brisk walk · 快走 · đi bộ nhanh"
+    ],
+    "wish": "Chúc bạn một buổi chiều tràn đầy năng lượng, giữ vững nhịp độ làm việc hiệu quả và gặt hái thật nhiều thành quả tuyệt vời.",
+    "nightWish": "Mong rằng khi đêm về, mọi bộn bề của ngày dài sẽ tan biến, để lại cho bạn một giấc ngủ thật sâu và bình yên.",
+    "notification": {
+      "english": "Walk outside instead of sugary coffee.",
+      "chinese": "出门快走比喝咖啡更好。",
+      "vietnamese": "Đi bộ nhanh thay vì uống cà phê."
+    },
+    "generatedAt": "2026-12-05T00:04:29.419Z",
+    "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0183",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "dialogue",
+    "title": "Bàn về việc duy trì thói quen viết lách suy ngẫm buổi tối",
+    "context": "Hai đồng nghiệp trò chuyện vào buổi tối về cách khép lại ngày dài bằng việc viết lách.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Rather than letting the day's stress linger into the night, I prefer sketching out a few quiet lines in my notebook.",
+        "chinese": "与其让白天的压力延 续到深夜，我更倾向于在笔记本上勾勒出几行安静的文字。",
+        "pinyin": "yǔ qí ràng bái tiān de yā lì yán xù dào shēn yè, wǒ gèng qīng xiàng yú zài bǐ jì běn shàng gōu lè chū jǐ háng ān jìng de wén zì.",
+        "vietnameseReading": "ỷ(3) chí(2) rang(4) bài(2) thêm(1) tơ ia(1) li(4) yan(2) sy(4) tao(4) sên(1) yê(4) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) trai(4) pỉ(3) chi(4) pẩn(3) sang(4) câu(1) lơ(4) chu(1) chỉ(3) háng(2) an(1) chỉng(4) tơ uấn(2) tư(4)",
+        "vietnamese": "Thay vì để áp lực ban ngày kéo dài đến tận đêm khuya, tôi thích phác thảo vài dòng chữ tĩnh lặng vào sổ tay hơn."
+      },
+      {
+        "speaker": "B",
+        "english": "That sounds wonderfully therapeutic, whereas my usual habit is just scrolling through endless feeds until I am too exhausted.",
+        "chinese": "听起来有极佳的疗愈效果，而我通常的习惯却是无休止地刷动态直到精疲力竭。",
+        "pinyin": "tīng qǐ lái yǒu jí jiā de liáo yù xiào guǒ, ér wǒ tōng cháng de xí guàn què shì wú xiū zhǐ de shuā dòng tài zhí dào jīng pí lì jié.",
+        "vietnameseReading": "thinh(1) chỉ(3) lai(2) iểu(3) chí(2) chia(1) tơ lẹo(2) uy(4) xiaô(4) cuổ(3) ơ(2) uổ(3) thong(1) chang(2) tơ si(2) cuản(4) chiết(4) sứ(4) ú(2) xưu(1) chỉ(3) tơ soa(1) tòng(4) thai(4) chí(2) tao(4) cing(1) pi(2) li(4) ciế(2)",
+        "vietnamese": "Nghe có vẻ chữa lành tuyệt vời, trong khi thói quen thường ngày của tôi chỉ là lướt bảng tin không dứt cho đến khi kiệt sức."
+      },
+      {
+        "speaker": "A",
+        "english": "It is simply a matter of choosing a gentle ritual that helps us transition peacefully from noise to calm.",
+        "chinese": "这纯粹是选择一种温和仪式的问题，好帮我们从喧嚣中平静地过渡到宁静。",
+        "pinyin": "zhè chún cuì shì xuǎn zé yī zhǒng wēn hé yí shì de wèn tí, hǎo bāng wǒ men cóng xuān xiāo zhōng píng jìng de guò dù dào níng jìng.",
+        "vietnameseReading": "chè(4) chuân(2) chuy(4) sứ(4) suản(3) chớ(2) i(1) chổng(3) uên(1) hứa(2) y(2) sứ(4) tơ uên(4) thí(2) hảo(3) pang(1) uổ(3) mần chỏng(2) suản(1) xẻo(1) trung(1) pính(2) chỉng(4) tơ cuô(4) tu(4) tao(4) ninh(2) chỉng(4)",
+        "vietnamese": "Đó đơn giản là việc chọn một nghi thức nhẹ nhàng giúp chúng ta chuyển từ ồn ào sang bình yên một cách tĩnh lặng."
+      },
+      {
+        "speaker": "B",
+        "english": "Perhaps I should trade my phone for a pen tonight and start carving out my own little sanctuary.",
+        "chinese": "也许今晚我也该放下手机拿起笔，开始打造属于自己的小小庇护所了。",
+        "pinyin": "yě xǔ jīn wǎn wǒ yě gāi fàng xià shǒu jī ná qǐ bǐ, kāi shǐ dǎ zào shǔ yú zì jǐ de xiǎo xiǎo bì hù suǒ le.",
+        "vietnameseReading": "iê(3) sy(3) cin(1) uản(3) uổ(3) iê(3) cai(1) phang(4) xia(4) sẩu(3) chi(1) ná(2) chỉ(3) pỉ(3) khai(1) chỉ(3) tả(3) tảo(4) su(3) ý(2) tư(4) chỉ(3) tơ xẻo(3) xẻo(3) pỉ(4) hù(4) suổ(3) lơ",
+        "vietnamese": "Có lẽ tối nay tôi cũng nên đổi điện thoại lấy cây bút và bắt đầu tạo dựng chốn dung thân nhỏ bé cho riêng mình."
+      }
+    ],
+    "note": "Cấu trúc 与其 A，更倾向于 B được dùng để so sánh hai phương án, trong đó phương án B được nhấn mạnh là sự lựa chọn ưu tiên giúp mang lại giá trị tích cực hơn so với phương án A.",
+    "challenge": "Hãy viết một đoạn ngắn từ ba đến năm câu bằng tiếng Trung chia sẻ về thói quen thư giãn buổi tối của bạn.",
+    "grammarFocus": "Sử dụng cấu trúc so sánh lựa chọn 与其 A，更倾向于 B",
+    "vocabulary": [
+      "Rather than · 与其 · thay vì",
+      "Therapeutic · 疗愈 · chữa lành",
+      "Ritual · 仪式 · nghi thức",
+      "Sanctuary · 庇护所 · chốn bình yên",
+      "Transition · 过渡 · chuyển tiếp"
+    ],
+    "wish": "Chúc bạn khép lại ngày dài bằng sự bình yên trọn vẹn và tìm thấy niềm vui trong từng dòng chữ tĩnh lặng.",
+    "nightWish": "Khép lại màn đêm bằng một không gian dịu êm, mong những giấc mơ đẹp sẽ ôm ấp tâm hồn bạn.",
+    "notification": {
+      "english": "Sketching quiet lines in my notebook",
+      "chinese": "在笔记本上勾勒安静文字",
+      "vietnamese": "Phác thảo vài dòng chữ tĩnh lặng"
+    },
+    "generatedAt": "2026-12-05T00:05:31.207Z",
+    "generator": "gemini-3.5-flash-lite"
   }
 ]
