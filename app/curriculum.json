@@ -6633,5 +6633,131 @@
     },
     "generatedAt": "2026-12-05T23:22:55.229Z",
     "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0187",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "sentence",
+    "title": "Bàn về việc rèn luyện tư duy phản biện qua việc đọc sách chuyên sâu",
+    "context": "Một góc nhìn sâu sắc về việc không chỉ tiếp thu thông tin một chiều mà chủ động đối thoại với tác giả.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Rather than swallowing every printed argument hook, line, and sinker, I prefer interrogating the underlying assumptions with a sharp, independent mind.",
+        "chinese": "与其对印刷出的每一项论点照单全收，我更倾向于用敏锐独立的思维去质问其背后的假设。",
+        "pinyin": "yǔ qí duì yìn shuā chū de měi yī xiàng lùn diǎn zhào dān quán shōu, wǒ gēng qīng xiàng yú yòng mǐn ruì dú lì de sī wéi qù zhì wèn qí bèi hòu de jiǎ shè.",
+        "vietnameseReading": "ỷ(3) chí(2) tuy(4) y(4) soa(1) chu(1) tơ mây(3) i(1) xiang(4) luân(4) điển(3) cháo(4) tan(1) chuán(2) sấu(1) uổ(3) câng(1) ch'ing(1) xiang(4) ý(2) yống(4) mỉng(3) ruây(4) tu(2) li(4) tơ sư(1) uấy(2) chiệu(4) trư(4) uên(4) chí(2) pây(4) hâu(4) tơ chẻ(3) sơ(4)",
+        "vietnamese": "Thay vì nuốt trọn mọi lập luận in sẵn, tôi thích dùng tư duy sắc sảo, độc lập để chất vấn các giả định đằng sau."
+      }
+    ],
+    "note": "Cấu trúc 与其 A，更倾向于 B dùng để biểu thị sự so sánh lựa chọn phương án thay thế hữu ích hơn, đặc biệt trong việc thể hiện tư duy phản biện.",
+    "challenge": "Hãy thu âm một đoạn ngắn 1 phút nói về cách bạn phản biện một quan điểm quen thuộc trong công việc.",
+    "grammarFocus": "Sử dụng cấu trúc so sánh lựa chọn 与其 A，更倾向于 B",
+    "vocabulary": [
+      "Rather than · 与其 · Thay vì",
+      "Argument · 论点 · Lập luận",
+      "Assumption · 假设 · Giả định"
+    ],
+    "wish": "Chào buổi sáng! Mong rằng ngày mới sẽ mang đến cho bạn nhiều góc nhìn sáng suốt và những cơ hội tuyệt vời.",
+    "nightWish": "Khép lại một ngày với tâm thế bình an và những giấc mơ đẹp nhé.",
+    "notification": {
+      "english": "Question assumptions with a sharp mind.",
+      "chinese": "用独立思维去质问背后的假设。",
+      "vietnamese": "Dùng tư duy sắc sảo để chất vấn giả định."
+    },
+    "generatedAt": "2026-12-06T23:27:59.747Z",
+    "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0188",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "message",
+    "title": "Chia sẻ khoảnh khắc tự tay pha chế tách cà phê buổi trưa",
+    "context": "Nhắn tin chia sẻ với đồng nghiệp về cách tự tay pha một tách cà phê thủ công trong giờ nghỉ trưa để làm dịu đi sự căng thẳng.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Instead of ordering a rushed takeaway latte, I find quiet joy in manually grinding these artisan beans right here at my desk.",
+        "chinese": "与其点一杯匆忙的外卖拿铁，我更乐意在这张办公桌前亲手研磨这些手冲咖啡豆。",
+        "pinyin": "yǔqí diǎn yī bēi cōngmáng de wàimài nátiě, wǒ gèng lèyì zài zhè zhāng bàngōngzhuō qián qīnshǒu yánmó zhèxiē shǒuchōng kāfēidòu.",
+        "vietnameseReading": "ỷ(3) chí(2) điển(3) i(1) bê(1) châu(1) máng(2) tơ uải(4) mải(4) ná(2) tẻ(3) uổ(3) cêng(4) lơ(4) i(4) trai(4) chè(4) chảng(1) ban(4) công(1) truô(1) chién(2) chín(1) sẩu(3) yan(2) mố(2) chè(4) xiế(1) sẩu(3) chông(1) kha(1) phây(1) tâu(4)",
+        "vietnamese": "Thay vì gọi một ly latte mang đi vội vã, tôi thấy niềm vui lặng lẽ khi tự tay xay những hạt cà phê thủ công ngay tại bàn làm việc."
+      }
+    ],
+    "note": "Bài học sử dụng cấu trúc so sánh lựa chọn 与其 A，我更乐意 B nhằm diễn tả việc từ bỏ một thói quen tiện lợi nhưng vô vị để chọn một trải nghiệm thủ công mang lại sự bìnhyên trong tâm hồn.",
+    "challenge": "Hãy viết hoặc nói một câu bằng tiếng Trung áp dụng cấu trúc 与其 A，我更乐意 B để chia sẻ về một sở thích thủ công giúp bạn thư giãn.",
+    "grammarFocus": "Sử dụng cấu trúc '与其 A，我更乐意 B' để thể hiện sự dịch chuyển từ thói quen công nghiệp sang trải nghiệm thủ công tĩnh tại.",
+    "vocabulary": [
+      "takeaway latte · 外卖拿铁 · latte mang đi",
+      "artisan beans · 手冲咖啡豆 · hạt cà phê thủ công",
+      "quiet joy · 安静的喜悦 · niềm vui lặng lẽ"
+    ],
+    "wish": "Chúc bạn buổi trưa tràn đầy năng lượng nhẹ nhàng, thưởng thức trọn vẹn từng khoảnh khắc tự tại bên tách cà phê thơm lừng.",
+    "nightWish": "Khép lại một ngày dài với những bộn bề, chúc bạn chìm vào giấc ngủ sâu trong làn hương dạo khúc êm đềm và thanh thản.",
+    "notification": {
+      "english": "Enjoying quiet joy with manual coffee.",
+      "chinese": "亲手研磨享受宁静喜悦。",
+      "vietnamese": "Tự tay xay cà phê tận hưởng niềm vui."
+    },
+    "generatedAt": "2026-12-06T23:28:21.861Z",
+    "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0189",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "dialogue",
+    "title": "Bàn về việc buông bỏ kỳ vọng hoàn hảo trước giờ đi ngủ",
+    "context": "Hai người bạn trò chuyện vào lúc đêm muộn về cách gác lại áp lực hoàn hảo để có giấc ngủ ngon.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Instead of replaying every single flaw from today in my head, I prefer whispering a gentle goodbye to them before the lights go out.",
+        "chinese": "与其在脑海里反复重播今天的每一个瑕疵，我更倾向于在熄灯前向它们轻轻道一声晚安。",
+        "pinyin": "yǔ qí zài nǎo hǎi lǐ fǎn fù chóng bō jīn tiān de měi yí gè xiá cī, wǒ gèng qīng xiàng yú zài xī dēng qián xiàng tā men qīng qīng dào yì shēng wǎn ān.",
+        "vietnameseReading": "ỷ(3) chí(2) trai(4) nào(3) hải(3) lỉ(3) phản(3) phu(4) chóng(2) pơ(1) cin(1) thêm(1) tơ mây(3) y(2) cợ(4) xia(2) cứ(1) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) trai(4) xế(1) đẩy(1) chién(2) xiang(4) tha(1) mần ch'ing(1) ch'ing(1) tao(4) i(4) sâng(1) uản(3) an(1)",
+        "vietnamese": "Thay vì phát lại mọi sơ suất của ngày hôm nay trong đầu, tôi thích thì thầm một lời chào tạm biệt nhẹ nhàng trước khi đèn tắt."
+      },
+      {
+        "speaker": "B",
+        "english": "That sounds wonderfully releasing, whereas my old habit was endlessly critiquing my performance until dawn.",
+        "chinese": "听起来有极大的释放感，而我过去的习惯却是不休止地批判自己的表现直到天亮。",
+        "pinyin": "tīng qǐ lái yǒu jí dà de shì fàng gǎn, ér wǒ guò qù de xí guàn què shì bù xiū zhǐ de pī pàn zì jǐ de biǎo xiàn zhí dào tiān liàng.",
+        "vietnameseReading": "thinh(1) chỉ(3) lai(2) iểu(3) chí(2) ta(4) tơ sứ(4) phang(4) cản(3) ơ(2) uổ(3) cuô(4) chiệu(4) tơ si(2) cuản(4) chiết(4) sứ(4) pu(4) xưu(1) chỉ(3) tơ pi(1) pan(4) tư(4) chỉ(3) tơ piao(3) xiên(4) chí(2) tao(4) thêm(1) liảng(4)",
+        "vietnamese": "Nghe thật sự giải tỏa biết bao, trong khi thói quen cũ của tôi là không ngừng chỉ trích màn thể hiện của bản thân cho đến tận sáng."
+      },
+      {
+        "speaker": "A",
+        "english": "It is simply a matter of trading relentless pressure for a quiet shelter of grace.",
+        "chinese": "这纯粹是用不依不饶的压力换取一处优雅安静庇护所的过程。",
+        "pinyin": "zhè chún cuì shì yòng bù yī bù ráo de yā lì huàn qǔ yí chù yōu yǎ ān jìng bì hù suǒ de guò chéng.",
+        "vietnameseReading": "chè(4) chuân(2) chuy(4) sứ(4) yống(4) pu(4) i(1) pu(4) rao(2) tơ ia(1) li(4) hoản(4) chủ(3) y(2) chù(4) iêu(1) ia(3) an(1) chỉng(4) pỉ(4) hù(4) suổ(3) tơ cuô(4) chấng(2)",
+        "vietnamese": "Đó thuần túy là quá trình đánh đổi áp lực không khoan nhượng để lấy một chốn dung thân yên bình và tao nhã."
+      },
+      {
+        "speaker": "B",
+        "english": "Perhaps tonight I shall finally close the ledger of expectations and let my soul rest.",
+        "chinese": "也许今晚我终于可以合上期望的账本，让灵魂好好歇息了。",
+        "pinyin": "yě xǔ jīn wǎn wǒ zhōng yú kě yǐ hé shàng qī wàng de zhàng běn, ràng líng hún hǎo hǎo xiē xī le.",
+        "vietnameseReading": "iê(3) sy(3) cin(1) uản(3) uổ(3) trung(1) ý(2) khể(3) ỉ(3) hứa(2) sang(4) chi(1) oảng(4) tơ chảng(4) pẩn(3) rang(4) lứng(2) hún(2) hảo(3) hảo(3) xiế(1) xế(1) lơ",
+        "vietnamese": "Có lẽ tối nay tôi cuối cùng cũng có thể khép lại sổ cái của những kỳ vọng và để tâm hồn được nghỉ ngơi."
+      }
+    ],
+    "note": "Bài học sử dụng cấu trúc so sánh lựa chọn 与其 A，更倾向于 B để chỉ rõ hành động từ bỏ sự hoàn hảo bị động và chuyển sang phương án bảo vệ tâm trí tối ưu hơn vào ban đêm.",
+    "challenge": "Hãy tự nhủ to một câu bằng tiếng Trung hoặc tiếng Anh về việc buông bỏ áp lực trong ngày trước khi đi ngủ.",
+    "grammarFocus": "Cấu trúc 与其 A，更倾向于 B dùng để biểu thị sự so sánh lựa chọn phương án thay thế tối ưu hơn.",
+    "vocabulary": [
+      "flaw · 瑕疵 · sơ suất",
+      "releasing · 释放感 · cảm giác giải tỏa",
+      "ledger · 账本 · sổ cái"
+    ],
+    "wish": "Mong bạn khép lại mọi bận rộn trong ngày, để tâm hồn được thả lỏng hoàn toàn trong giấc ngủ bình yên.",
+    "nightWish": "Khép lại màn đêm bằng sự dịu êm, chúc bạn chìm vào giấc mơ ngọt ngào không vướng bận.",
+    "notification": {
+      "english": "Release today and welcome deep rest.",
+      "chinese": "放下今天，迎接深沉的休憩。",
+      "vietnamese": "Buông bỏ hôm nay và chào đón nghỉ ngơi."
+    },
+    "generatedAt": "2026-12-06T23:28:28.785Z",
+    "generator": "gemini-3.5-flash-lite"
   }
 ]
