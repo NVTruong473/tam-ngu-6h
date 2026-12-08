@@ -6759,5 +6759,125 @@
     },
     "generatedAt": "2026-12-06T23:28:28.785Z",
     "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0190",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "sentence",
+    "title": "Bàn về việc thiết lập lại cấu trúc ngày mới thay vì để sự hỗn loạn cuốn đi",
+    "context": "Một buổi sáng thức dậy khi mọi thứ có vẻ chệch choạc, thay vì rơi vào hoảng loạn, ta chọn cách bình tĩnh sắp xếp lại trật tự.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Instead of letting unexpected setbacks derail my morning entirely, I prefer rewriting every single detail of today's plan with a calm hand.",
+        "chinese": "与其让意料之外的挫折彻底打乱我的早晨，我更倾向于用平静的手笔重写今天被打破的计划的每一个细节。",
+        "pinyin": "yǔ qí ràng yì liào zhī wài de cuò zhé chè dǐ dǎ luàn wǒ de zǎo chén, wǒ gèng qīng xiàng yú yòng píng jìng de shǒu bǐ chóng xiě jīn tiān bèi dǎ pò de jì huà de měi yī gè xì jié.",
+        "vietnameseReading": "ỷ(3) chí(2) rang(4) i(4) lẹo(4) trư(1) uải(4) tơ cuốc(4) trế(2) chơ(4) đỉ(3) tả(3) loan(4) uổ(3) tơ tảo(3) chân(2) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) yống(4) pính(2) chỉng(4) tơ sẩu(3) pỉ(3) chóng(2) xỉa(3) cin(1) thêm(1) pây(4) tả(3) pô(4) tơ chi(4) hua(4) tơ mây(3) i(1) cợ(4) xì(4) ciế(2)",
+        "vietnamese": "Thay vì để những trở ngại bất ngờ làm chệch hướng hoàn toàn buổi sáng, tôi thích dùng một đôi tay bình tĩnh để viết lại từng chi tiết trong kế hoạch hôm nay."
+      }
+    ],
+    "note": "Cấu trúc 与其 A，更倾向于 B được sử dụng để nhấn mạnh sự từ bỏ một phản ứng tiêu cực bị động (A) để chuyển sang một hành động mang tính chủ động, xây dựng (B). Sự khác biệt sắc thái giữa tiếng Anh và tiếng Trung nằm ở chỗ tiếng Anh dùng phân từ 'letting... derail', trong khi tiếng Trung dùng '让...打乱' cùng với cụm định ngữ dài '被打破的计划的每一个细节' để bổ nghĩa cho hành động viết lại.",
+    "challenge": "Hãy thu âm lại câu trên bằng cả tiếng Anh và tiếng Trung với tốc độ tự nhiên, tập trung nhấn mạnh vào các từ chỉ sự chủ động.",
+    "grammarFocus": "Sử dụng cấu trúc so sánh lựa chọn 与其 A，更倾向于 B để thể hiện sự dịch chuyển nhận thức và hành động.",
+    "vocabulary": [
+      "unexpected setback · 意料之外的挫折 · trở ngại bất ngờ",
+      "derail · 打乱 · làm chệch hướng",
+      "calm hand · 平静的手笔 · đôi tay bình tĩnh"
+    ],
+    "wish": "Mong rằng ánh sáng ban mai sẽ dịu dàng ôm ấp lấy những dự định mới của bạn, mang lại nguồn năng lượng vững chãi cho cả ngày dài.",
+    "nightWish": "Khi màn đêm buông xuống, hãy để những lo toan trôi đi theo gió, chúc bạn có một giấc ngủ sâu và bình yên.",
+    "notification": {
+      "english": "Choose calm over chaos this morning.",
+      "chinese": "以平静代替混乱的早晨。",
+      "vietnamese": "Chọn sự bình yên thay vì hỗn loạn."
+    },
+    "generatedAt": "2026-12-08T05:47:57.128Z",
+    "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0191",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "message",
+    "title": "Bàn về việc duy trì thói quen đi bộ ngắn sau bữa trưa để nạp lại năng lượng",
+    "context": "Nhắn tin chia sẻ với đồng nghiệp về cách tận dụng thời gian nghỉ trưa để cân bằng thể chất và tinh thần thay vì ngồi lì một chỗ.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Instead of sitting at my desk right after lunch, I prefer taking a short brisk walk to let my lunch settle.",
+        "chinese": "与其午饭后立刻坐在办公桌前，我更倾向于进行一次短途快走来消食。",
+        "pinyin": "yǔqí wǔfàn hòu lìkè zuò zài bàngōngzhuō qián, wǒ gèng qīngxiàng yú jìnxíng yí cì duǎntú kuàizǒu lái xiāoshí.",
+        "vietnameseReading": "ỷ(3) chí(2) uổ(3) phan(4) hâu(4) li(4) khè(4) chuô(4) trai(4) ban(4) công(1) truô(1) chién(2) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) cin(4) xíng(2) y(2) cì(4) tuản(3) thu(2) khuải(4) dẩu(3) lai(2) xẻo(1) sứ(2)",
+        "vietnamese": "Thay vì ngồi ngay vào bàn làm việc sau bữa trưa, tôi thích đi bộ nhanh một chút để tiêu hóa thức ăn."
+      }
+    ],
+    "note": "Bài học sử dụng cấu trúc so sánh lựa chọn 与其 A，更倾向于 B để thể hiện việc từ bỏ một thói quen tĩnh tại, bị động và chủ động chọn phương án lành mạnh hơn. Điểm khác biệt Anh-Trung là tiếng Anh thường đặt mệnh đề thay thế lên trước hoặc dùng cấu trúc song song, trong khi tiếng Trung dùng 与其 ở vế đầu để loại trừ và 倾向于 ở vế sau để định hướng hành động rõ rệt.",
+    "challenge": "Hãy viết hoặc ghi âm một câu ngắn bằng tiếng Trung kể về một thói quen nhỏ bạn làm sau giờ ăn trưa để giữ gìn sức khỏe.",
+    "grammarFocus": "Sử dụng cấu trúc so sánh lựa chọn 与其 A，更倾向于 B để chỉ ra phương án thay thế tối ưu cho sức khỏe.",
+    "vocabulary": [
+      "Instead of · 与其 · thay vì",
+      "Brisk walk · 快走 · đi bộ nhanh",
+      "Digest · 消食 · tiêu hóa thức ăn"
+    ],
+    "wish": "Chúc bạn buổi trưa tràn đầy năng lượng tươi mới, biết trân trọng những phút giây nghỉ ngơi để tái tạo sức bật cho cả ngày dài.",
+    "nightWish": "Mong đêm nay mang đến cho bạn giấc ngủ thật sâu, gác lại mọi bận rộn để tâm hồn được ôm trọn bởi sự bình yên tuyệt đối.",
+    "notification": {
+      "english": "Instead of sitting after lunch, I walk.",
+      "chinese": "与其午后久坐，我更倾向于快走。",
+      "vietnamese": "Thay vì ngồi sau bữa trưa, tôi đi bộ."
+    },
+    "generatedAt": "2026-12-08T05:51:21.678Z",
+    "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0192",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "dialogue",
+    "title": "Bàn về việc buông bỏ những lo âu vụn vặt trước giấc ngủ",
+    "context": "Hai người bạn trò chuyện vào tối muộn về cách gác lại gánh nặng trong ngày trước khi đi ngủ.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Instead of letting unresolved worries chase each other in my mind all night, I prefer writing them down and closing the journal with a definitive click.",
+        "chinese": "与其让未解的忧虑整夜在脑海里追逐，我更倾向于把它们写下来，然后带着笃定的咔哒声合上日记本。",
+        "pinyin": "yǔqí ràng wèijiě de yōulǜ zhěngyè zài nǎohǎili zhuīzhú, wǒ gèng qīngxiàng yú bǎ tāmen xiě xiàlái, ránhòu dàizhe dǔdìng de kādā shēng héshàng rìjìběn.",
+        "vietnameseReading": "ỷ(3) chí(2) rang(4) uây(4) chie(3) tơ iêu(1) lu(4) chẩng(3) yê(4) trai(4) nào(3) hải(3) lỉ truây(1) chu(2) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) bả(3) tha(1) mần xỉa(3) xia(4) lai(2) ran(2) hâu(4) đai(4) chơ đụ(3) tìng(4) tơ kha(1) ta(1) sâng(1) hứa(2) sang(4) rư(4) chi(4) pẩn(3)",
+        "vietnamese": "Thay vì để những lo âu chưa được giải quyết rượt đuổi nhau trong tâm trí suốt cả đêm, tôi thiên về việc viết chúng ra rồi khép lại cuốn nhật ký với một tiếng cạch dứt khoát."
+      },
+      {
+        "speaker": "B",
+        "english": "That sounds wonderfully grounding, whereas my old habit was tossing and turning while replaying every single awkward conversation.",
+        "chinese": "听起来极其脚踏实地，而我过去的习惯却是翻来覆去地重放每一段尴尬的对话。",
+        "pinyin": "tīng qǐlái jíqí jiǎotàshídì, ér wǒ guòqù de xíguàn què shì fānláifùqù de chóngfàng měi yīduàn gāngà de duìhuà.",
+        "vietnameseReading": "thinh(1) chỉ(3) lai(2) chí(2) chí(2) chảo(3) tha(4) sứ(2) tì(4) ơ(2) uổ(3) cuô(4) chiệu(4) tơ si(2) cuản(4) chiết(4) sứ(4) phan(1) lai(2) phu(4) chiệu(4) tơ chóng(2) phang(4) mây(3) i(1) toan(4) can(1) ca(4) tơ tuy(4) hua(4)",
+        "vietnamese": "Nghe có vẻ vô cùng vững chãi, trong khi thói quen cũ của tôi lại là trằn trọc trở mình và phát lại từng cuộc trò chuyện ngượng ngùng."
+      },
+      {
+        "speaker": "A",
+        "english": "It is simply a matter of drawing a clear line between the day that was and the peace that is yet to come.",
+        "chinese": "这纯粹是在已经过去的日子和即将到来的平静之间划清界限的问题。",
+        "pinyin": "zhè chúncuì shì zài yǐjīng guòqù de rìzi hé jíjiāng dàolái de píngjìng zhījiān huà qīng jièxiàn de wèntí.",
+        "vietnameseReading": "chè(4) chuân(2) chuy(4) sứ(4) trai(4) ỉ(3) cing(1) cuô(4) chiệu(4) tơ rư(4) tư hứa(2) chí(2) ciang(1) tao(4) lai(2) tơ pính(2) chỉng(4) trư(1) chiên(1) hua(4) ch'ing(1) chie(4) xiên(4) tơ uên(4) thí(2)",
+        "vietnamese": "Đó thuần túy chỉ là vấn đề vạch ra một ranh giới rõ ràng giữa ngày đã qua và sự bình yên sắp tới."
+      }
+    ],
+    "note": "Cấu trúc 与其 A，更倾向于 B được dùng để biểu thị sự so sánh lựa chọn phương án thay thế hữu ích hơn. Trong tiếng Trung, cụm từ này giúp chuyển dịch từ trạng thái bị động sang hành động chủ động mang tính chữa lành.",
+    "challenge": "Hãy viết một đoạn ngắn bằng tiếng Trung và tiếng Anh khoảng 2 câu mô tả cách bạn gác lại áp lực công việc trước khi bước lên giường ngủ.",
+    "grammarFocus": "Sử dụng cấu trúc so sánh lựa chọn 与其 A，更倾向于 B để xác lập ranh giới tinh thần.",
+    "vocabulary": [
+      "unresolved worries · 未解的忧虑 · lo âu chưa giải quyết",
+      "definitive click · 笃定的咔哒声 · tiếng cạch dứt khoát",
+      "tossing and turning · 翻来覆去 · trằn trọc khó ngủ",
+      "clear line · 划清界限 · vạch rõ ranh giới",
+      "peace that is yet to come · 即将到来的平静 · sự bình yên sắp tới"
+    ],
+    "wish": "Mong màn đêm ngoài kia dịu dàng ôm lấy những nỗ lực thầm lặng của bạn, để ngày mai bắt đầu với một tâm hồn thảnh thơi.",
+    "nightWish": "Chúc bạn khép lại mọi bộn bề sau cánh cửa phòng ngủ, chìm vào giấc mơ êm đềm và thức dậy với nguồn năng lượng trong trẻo.",
+    "notification": {
+      "english": "Close the day with quiet intention.",
+      "chinese": "以宁静的初心为一天画上句号。",
+      "vietnamese": "Khép lại một ngày với tâm thế tĩnh lặng."
+    },
+    "generatedAt": "2026-12-08T05:59:00.783Z",
+    "generator": "gemini-3.5-flash-lite"
   }
 ]
