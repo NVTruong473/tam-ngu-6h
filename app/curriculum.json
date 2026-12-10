@@ -6997,5 +6997,123 @@
     },
     "generatedAt": "2026-12-09T02:49:50.362Z",
     "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0196",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "sentence",
+    "title": "Bàn về việc duy trì tư duy linh hoạt trước những thay đổi lịch trình",
+    "context": "Một góc suy ngẫm vào buổi sáng về cách đón nhận các biến động bất ngờ trong công việc thay vì bực bội.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Rather than letting a sudden schedule shift ruin my morning momentum, I prefer adapting with a calm, flexible mindset.",
+        "chinese": "与其让突如其来的行程变动打乱早晨的节奏，我更倾向于以平静灵活的心态去适应。",
+        "pinyin": "Yǔqí ràng tūrúqǐlái de xíngchéng biàndòng dǎluàn zǎochén de jiézòu, wǒ gèng qīngxiàng yú yǐ píngjìng línghuó de xīntài qù shìyìng.",
+        "vietnameseReading": "ỷ(3) chí(2) rang(4) thu(1) rú(2) chỉ(3) lai(2) tơ xíng(2) chấng(2) piên(4) tòng(4) tả(3) loan(4) tảo(3) chân(2) tơ ciế(2) dẩu(4) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) ỉ(3) pính(2) chỉng(4) lứng(2) huó(2) tơ xin(1) thai(4) chiệu(4) sứ(4) ying(4)",
+        "vietnamese": "Thay vì để sự thay đổi lịch trình bất ngờ làm xáo trộn nhịp điệu buổi sáng, tôi thích nghi với một tâm thế bình tĩnh và linh hoạt hơn."
+      }
+    ],
+    "note": "Cấu trúc so sánh lựa chọn 与其 A，更倾向于 B được dùng để chỉ ra việc từ bỏ một phản ứng tiêu cực bị động (để sự thay đổi làm phiền lòng) và chủ động chọn lựa thái độ tích cực thay thế. Điểm khác biệt Anh-Trung là tiếng Anh dùng phân từ 'letting' mở đầu mệnh đề, còn tiếng Trung dùng cụm giới từ 与其 đi trước hành động bị loại bỏ.",
+    "challenge": "Hãy viết một đoạn ngắn bằng cả tiếng Anh và tiếng Trung về một lần lịch trình của bạn thay đổi phút chót và cách bạn giữ bình tĩnh.",
+    "grammarFocus": "Sử dụng cấu trúc so sánh lựa chọn 与其 A，更倾向于 B để xác lập sự chuyển biến thái độ.",
+    "vocabulary": [
+      "schedule shift · 行程变动 · thay đổi lịch trình",
+      "momentum · 节奏 · nhịp điệu",
+      "flexible mindset · 灵活的心态 · tâm thế linh hoạt"
+    ],
+    "wish": "Chúc bạn một buổi sáng tràn đầy năng lượng tỉnh thức, biết uyển chuyển đón nhận mọi đổi thay bất ngờ trong ngày.",
+    "nightWish": "Khép lại một ngày nhiều biến động, mong bạn trút bỏ mọi vướng bận và chìm vào giấc ngủ thật sâu và yên bình.",
+    "notification": {
+      "english": "Adapting to sudden shifts calmly.",
+      "chinese": "以平静心态适应行程变动。",
+      "vietnamese": "Bình tĩnh thích nghi với mọi đổi thay."
+    },
+    "generatedAt": "2026-12-10T06:59:27.983Z",
+    "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0197",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "message",
+    "title": "Bàn về việc rèn luyện thói quen kiên nhẫn khi chờ đợi phản hồi công việc",
+    "context": "Nhắn tin chia sẻ với đồng nghiệp về cách giữ tâm trạng bình tĩnh thay vì lo lắng khi đợi kết quả.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Instead of anxiously refreshing my inbox every five minutes, I prefer trusting the process and focusing on the next task.",
+        "chinese": "与其焦急地每隔五分钟刷新收件箱，我更倾向于相信流程并专注于下一个任务。",
+        "pinyin": "yǔqí jiāojí de měi gé wǔ fēnzhōng shuāxīn shōujiànxiāng, wǒ gèng qīngxiàng yú xiāngxìn liúchéng bìng zhuānzhù yú xià yī gè rènwù.",
+        "vietnameseReading": "ỷ(3) chí(2) chia(1) chí(2) tơ mây(3) cớ(2) uổ(3) phân(1) trung(1) soa(1) xin(1) sấu(1) chiên(4) xiang(1) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) xiang(1) xin(4) liu(2) chấng(2) bỉng(4) chuai(1) chu(4) ý(2) xia(4) i(1) cợ(4) rần(4) uô(4)",
+        "vietnamese": "Thay vì sốt ruột làm mới hộp thư mỗi năm phút, tôi thiên về việc tin tưởng quy trình và tập trung vào nhiệm vụ tiếp theo."
+      }
+    ],
+    "note": "Cấu trúc 与其 A，更倾向于 B được sử dụng để so sánh giữa hai lựa chọn, trong đó vế A biểu thị hành động bị động, sốt ruột cần loại bỏ, còn vế B thể hiện phương án chủ động, bình tĩnh và hiệu quả hơn. Khác với tiếng Anh thường dùng 'Instead of doing A, I prefer B', tiếng Trung đặt vế so sánh 与其 ở đầu câu để tạo nhịp điệu cân đối.",
+    "challenge": "Hãy viết hoặc nói một câu ngắn bằng tiếng Trung chia sẻ cách bạn giữ bình tĩnh khi chờ đợi kết quả một công việc quan trọng.",
+    "grammarFocus": "Sử dụng cấu trúc so sánh lựa chọn 与其 A，更倾向于 B để thể hiện sự dịch chuyển từ trạng thái lo âu sang phương án hành động chủ động.",
+    "vocabulary": [
+      "Instead of · 与其 · Thay vì",
+      "Inbox · 收件箱 · Hộp thư đến",
+      "Trusting the process · 相信流程 · Tin tưởng quy trình"
+    ],
+    "wish": "Chúc bạn buổi trưa tràn đầy năng lượng, giữ được sự tĩnh tại và hoàn thành mọi dự định một cách thong thả.",
+    "nightWish": "Mong rằng màn đêm sẽ ôm ấp mọi mệt mỏi của bạn, mang lại giấc ngủ sâu và những giấc mơ thật bình yên.",
+    "notification": {
+      "english": "Trust the process and stay calm.",
+      "chinese": "与其焦急不如专注于当下。",
+      "vietnamese": "Hãy bình tĩnh và tin tưởng quy trình."
+    },
+    "generatedAt": "2026-12-10T07:00:04.108Z",
+    "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0198",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "dialogue",
+    "title": "Bàn về việc buông bỏ kỳ vọng kiểm soát tuyệt đối trước khi nghỉ ngơi",
+    "context": "Hai người bạn trao đổi vào buổi tối về cách thả lỏng tâm trí thay vì cứ cố gắng quản lý mọi chi tiết nhỏ.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Rather than exhausting myself trying to micromanage every unpredictable variable tonight, I prefer letting the evening unfold on its own terms.",
+        "chinese": "与其今晚耗尽精力试图微观管理每一个不可预测的变数，我更倾向于让这个夜晚按它自己的方式展开。",
+        "pinyin": "yǔ qí jīn wǎn hào jìn jīng lì shì tú wēi guān guǎn lǐ měi yī gè bù kě yù cè de biàn shù, wǒ gèng qīng xiàng yú ràng zhè gè yè wǎn àn tā zì jǐ de fāng shì zhǎn kāi.",
+        "vietnameseReading": "ỷ(3) chí(2) cin(1) uản(3) hảo(4) cin(4) cing(1) li(4) sứ(4) thu(2) uây(1) cuan(1) cuản(3) lỉ(3) mây(3) i(1) cợ(4) pu(4) khể(3) uy(4) trơ(4) tơ piên(4) su(4) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) rang(4) chè(4) cợ(4) yê(4) uản(3) an(4) tha(1) tư(4) chỉ(3) tơ phang(1) sứ(4) chản(3) khai(1)",
+        "vietnamese": "Thay vì kiệt sức cố gắng kiểm soát từng biến số khó lường tối nay, tôi thích để buổi tối tự diễn ra theo cách của nó hơn."
+      },
+      {
+        "speaker": "B",
+        "english": "That sounds wonderfully liberating, whereas my old habit was endlessly plotting tomorrow's moves until my brain refused to switch off.",
+        "chinese": "听起来有极大的解放感，而我过去的习惯却是无休止地策划明天的行动，直到我的大脑拒绝关机。",
+        "pinyin": "tīng qǐ lái yǒu jí dà de jiě fàng gǎn, ér wǒ guò qù de xí guàn què shì wú xiū zhǐ de cè huà míng tiān de xíng dòng, zhí dào wǒ de dà nǎo jù jué guān jī.",
+        "vietnameseReading": "thinh(1) chỉ(3) lai(2) iểu(3) chí(2) ta(4) tơ chie(3) phang(4) cản(3) ơ(2) uổ(3) cuô(4) chiệu(4) tơ si(2) cuản(4) chiết(4) sứ(4) ú(2) xưu(1) chỉ(3) tơ trơ(4) hua(4) mính(2) thêm(1) tơ xíng(2) tòng(4) chí(2) tao(4) uổ(3) tơ ta(4) nào(3) chu(4) chié(2) cuan(1) chi(1)",
+        "vietnamese": "Nghe thật giải phóng làm sao, trong khi thói quen cũ của tôi là không ngớt lên kế hoạch cho ngày mai đến mức đại não từ chối tắt máy."
+      },
+      {
+        "speaker": "A",
+        "english": "It is simply a matter of trading the illusion of total control for a deep, restorative stillness.",
+        "chinese": "这纯粹是用绝对控制的幻觉去换取一份深沉而富有修复力的宁静。",
+        "pinyin": "zhè chún cuì shì yòng jué duì kòng zhì de huàn jué qù huàn qǔ yī fèn shēn chén ér fù yǒu xiù fù lì de níng jìng.",
+        "vietnameseReading": "chè(4) chuân(2) chuy(4) sứ(4) yống(4) chié(2) tuy(4) khổng(4) trư(4) tơ hoản(4) chié(2) chiệu(4) hoản(4) chủ(3) i(1) phên(4) sên(1) chân(2) ơ(2) phu(4) iểu(3) xưu(4) phu(4) li(4) tơ ninh(2) chỉng(4)",
+        "vietnamese": "Đó đơn giản là việc đánh đổi ảo tưởng kiểm soát tuyệt đối lấy sự tĩnh lặng sâu lắng và đầy tính phục hồi."
+      }
+    ],
+    "note": "Cấu trúc 与其 A，我更倾向于 B được dùng để thể hiện sự từ bỏ một thói quen bị động, căng thẳng và lựa chọn phương án thay thế nhẹ nhàng, sáng suốt hơn.",
+    "challenge": "Hãy viết một đoạn ngắn 2 câu bằng tiếng Trung dùng cấu trúc 与其 A，我更倾向于 B để nói về việc bạn chọn nghỉ ngơi thay vì ôm đồm việc vào buổi tối.",
+    "grammarFocus": "Sử dụng cấu trúc so sánh lựa chọn 与其 A，我更倾向于 B",
+    "vocabulary": [
+      "micromanage · 微观管理 · quản lý vi mô",
+      "liberating · 解放感 · cảm giác giải phóng",
+      "restorative stillness · 修复力的宁静 · sự tĩnh lặng phục hồi"
+    ],
+    "wish": "Mong buổi tối nay mang lại cho bạn những phút giây buông xả nhẹ nhàng, để tâm trí được nghỉ ngơi trọn vẹn trong bình yên.",
+    "nightWish": "Khép lại một ngày dài nhiều suy ngẫm, hãy để mọi lo toan trôi đi theo màn đêm và tận hưởng giấc ngủ sâu thật êm đềm bạn nhé.",
+    "notification": {
+      "english": "Letting the evening unfold naturally.",
+      "chinese": "让这个夜晚按它自己的方式展开。",
+      "vietnamese": "Để buổi tối tự diễn ra theo cách của nó."
+    },
+    "generatedAt": "2026-12-10T07:00:46.816Z",
+    "generator": "gemini-3.5-flash-lite"
   }
 ]
