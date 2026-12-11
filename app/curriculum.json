@@ -7115,5 +7115,123 @@
     },
     "generatedAt": "2026-12-10T07:00:46.816Z",
     "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0199",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "sentence",
+    "title": "Bàn về việc duy trì nhịp thở ổn định trước áp lực công việc",
+    "context": "Một góc làm việc buổi sáng khi chuẩn bị đối mặt với các dự án dồn dập.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Rather than letting the sudden rush of urgent tasks quicken my pulse, I prefer pausing for a steady breath to anchor my thoughts.",
+        "chinese": "与其让突如其来的紧急任务加快心跳，我更倾向于停顿一下，用平稳的呼吸来锚定思绪。",
+        "pinyin": "yǔ qí ràng tū rú qí lái de jǐn jí rèn wù jiā kuài xīn tiào, wǒ gèng qīng xiàng yú tíng dùn yī xià, yòng píng wěn de hū xī lái máo dìng sī xù.",
+        "vietnameseReading": "ỷ(3) chí(2) rang(4) thu(1) rú(2) chí(2) lai(2) tơ chín(3) chí(2) rần(4) uô(4) chia(1) khuải(4) xin(1) thiaỏ(4) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) thính(2) đuân(4) i(1) xia(4) yống(4) pính(2) uẩn(3) tơ hú(1) xế(1) lai(2) mao(2) tìng(4) sư(1) sy(4)",
+        "vietnamese": "Thay vì để luồng nhiệm vụ gấp gáp bất ngờ làm tim đập nhanh hơn, tôi thích dừng lại một nhịp với hơi thở ổn định để định tâm suy nghĩ."
+      }
+    ],
+    "note": "Cấu trúc so sánh lựa chọn 与其 A，更倾向于 B giúp xác lập thái độ chủ động thay vì cuốn theo áp lực. Cụm '平稳的呼吸' diễn tả nhịp thở bình ổn, tự nhiên trong tiếng Trung.",
+    "challenge": "Hãy tự nhủ câu trên khi bắt đầu ngày mới và thử duy trì nhịp thở sâu trong hai phút.",
+    "grammarFocus": "Cấu trúc so sánh lựa chọn 与其 A，更倾向于 B",
+    "vocabulary": [
+      "urgent tasks · 紧急任务 · nhiệm vụ gấp gáp",
+      "steady breath · 平稳的呼吸 · nhịp thở ổn định",
+      "anchor thoughts · 锚定思绪 · định tâm suy nghĩ"
+    ],
+    "wish": "Chúc bạn có một buổi sáng tỉnh táo, vững vàng trước mọi biến động và luôn giữ được nhịp sống bình an của riêng mình.",
+    "nightWish": "Khép lại một ngày dài với tâm thế nhẹ nhàng, chúc bạn chìm vào giấc ngủ sâu và đón nhận những bình yên trọn vẹn.",
+    "notification": {
+      "english": "Pause for a steady breath.",
+      "chinese": "用平稳的呼吸锚定思绪。",
+      "vietnamese": "Dừng lại một nhịp thở ổn định."
+    },
+    "generatedAt": "2026-12-11T08:36:05.147Z",
+    "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0200",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "message",
+    "title": "Bàn về việc thiết lập ranh giới giao tiếp trong giờ nghỉ trưa",
+    "context": "Nhắn tin chia sẻ về cách bảo vệ thời gian nghỉ trưa khỏi những gián đoạn không cần thiết.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Rather than jumping straight into every group chat notification that pings during lunch, I prefer muting the noise to protect my quiet midday break.",
+        "chinese": "与其在午休时直接回复每一个弹出的群聊通知，我更倾向于将噪音静音来保护我安静的午间休息。",
+        "pinyin": "yǔ qí zài wǔ xiū shí zhí jiē huí fù měi yí gè dàn chū de qún liáo tōng zhī, wǒ gèng qīng xiàng yú jiāng zǎo yīn jìng yīn lái bǎo hù wǒ ān jìng de wǔ jiān xiū xī.",
+        "vietnameseReading": "ỷ(3) chí(2) trai(4) uổ(3) xưu(1) sứ(2) chí(2) chie(1) huây(2) phu(4) mây(3) y(2) cợ(4) tan(4) chu(1) tơ xuân(2) lẹo(2) thong(1) trư(1) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) ciang(1) tảo(3) y(1) chỉng(4) y(1) lai(2) bả(3) hù(4) uổ(3) an(1) chỉng(4) tơ uổ(3) chiên(1) xưu(1) xế(1)",
+        "vietnamese": "Thay vì trả lời ngay mọi thông báo nhóm bật lên trong giờ nghỉ trưa, tôi thích tắt tiếng sự ồn ào để bảo vệ khoảng thời gian nghỉ trưa yên tĩnh của mình."
+      }
+    ],
+    "note": "Cấu trúc 与其 A，更倾向于 B được dùng để so sánh hai phương án, trong đó A là hành động phản ứng bị động và B là lựa chọn tối ưu hơn. Trong tiếng Anh, cấu trúc Rather than A, I prefer B thể hiện rõ sự dịch chuyển trọng tâm.",
+    "challenge": "Viết một đoạn ngắn bằng tiếng Anh hoặc tiếng Trung chia sẻ về cách bạn chọn ngắt kết nối trong 30 phút nghỉ trưa hôm nay.",
+    "grammarFocus": "Cấu trúc so sánh lựa chọn 与其 A，更倾向于 B",
+    "vocabulary": [
+      "group chat notification · 群聊通知 · thông báo nhóm",
+      "mute the noise · 将噪音静音 · tắt tiếng ồn",
+      "midday break · 午间休息 · nghỉ trưa"
+    ],
+    "wish": "Chúc bạn có một buổi trưa thật trọn vẹn, nơi từng khoảng lặng nhỏ đều trở thành nguồn năng lượng tĩnh tại để nuôi dưỡng sự sáng tạo.",
+    "nightWish": "Khép lại một ngày dài với tâm thế nhẹ nhàng, mong rằng giấc ngủ đêm nay sẽ ôm trọn bạn vào một không gian bình yên.",
+    "notification": {
+      "english": "Mute noon chat noise for quiet focus.",
+      "chinese": "将午间聊天静音以保持专注。",
+      "vietnamese": "Tắt tiếng chat trưa để giữ sự tập trung."
+    },
+    "generatedAt": "2026-12-11T08:36:13.419Z",
+    "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0201",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "dialogue",
+    "title": "Bàn về việc buông bỏ lịch trình dày đặc để tìm lại không gian tự do vào buổi tối",
+    "context": "Hai đồng nghiệp trò chuyện vào lúc chập tối về việc từ bỏ thói quen lấp đầy thời gian rảnh bằng các khóa học kỹ năng.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Rather than cramming my evening hours with yet another online certification course, I prefer leaving the schedule completely blank to let my mind wander.",
+        "chinese": "与其把晚上的时间塞满又一个线上证书课程，我更倾向于把日程完全留白让思绪漫游。",
+        "pinyin": "Yǔqí bǎ wǎnshang de shíjiān sāimǎn yòu yí gè xiànshàng zhèngshū kèchéng, wǒ gèng qīngxiàng yú bǎ rìchéng wánquán liúbái ràng sīxù mànyóu.",
+        "vietnameseReading": "ỷ(3) chí(2) bả(3) uản(3) xang tơ sứ(2) chiên(1) sai(1) mản(3) iêu(4) y(2) cợ(4) xiên(4) sang(4) chấng(4) su(1) khè(4) chấng(2) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) bả(3) rư(4) chấng(2) oản(2) chuán(2) liu(2) bài(2) rang(4) sư(1) sy(4) mản(4) iêu(2)",
+        "vietnamese": "Thay vì nhồi nhét giờ buổi tối bằng thêm một khóa học chứng chỉ trực tuyến nữa, tôi thích để trống hoàn toàn lịch trình để tâm trí được lang thang."
+      },
+      {
+        "speaker": "B",
+        "english": "That sounds wonderfully restorative, whereas my old habit was constantly chasing productivity until my eyes burned.",
+        "chinese": "听起来有极佳的恢复效果，而我过去的习惯却是不断追逐生产力直到双眼发 痛。",
+        "pinyin": "Tīng qǐlái yǒu jíjiā de huīfù xiàoguǒ, ér wǒ guòqù de xíguàn què shì búduàn zhuīzhú shēngchǎnlì zhídào shuāngyǎn fātòng.",
+        "vietnameseReading": "thinh(1) chỉ(3) lai(2) iểu(3) chí(2) chia(1) tơ huy(1) phu(4) xiaô(4) cuổ(3) ơ(2) uổ(3) cuô(4) chiệu(4) tơ si(2) cuản(4) chiết(4) sứ(4) pu(2) toan(4) truây(1) chu(2) sâng(1) chan(3) li(4) chí(2) tao(4) soang(1) dản(3) pha(1) thong(4)",
+        "vietnamese": "Nghe có vẻ phục hồi tuyệt vời đấy, trong khi thói quen cũ của tôi là liên tục đuổi theo năng suất cho đến khi mỏi mắt."
+      },
+      {
+        "speaker": "A",
+        "english": "It is simply a matter of trading relentless self-improvement for a quiet evening of pure freedom.",
+        "chinese": "这纯粹是用不依不饶的自我提升去换取一个纯粹自由的安静夜晚。",
+        "pinyin": "Zhè chúncuì shì yòng bùyībùráo de zìwǒ tíshēng qù huànqǔ yí gè chúncuì zìyóu de ānjìng yèwǎn.",
+        "vietnameseReading": "chè(4) chuân(2) chuy(4) sứ(4) yống(4) pu(4) i(1) pu(4) rao(2) tơ tư(4) uổ(3) thí(2) sâng(1) chiệu(4) hoản(4) chủ(3) y(2) cợ(4) chuân(2) chuy(4) tư(4) iêu(2) tơ an(1) chỉng(4) yê(4) uản(3)",
+        "vietnamese": "Đó đơn giản là việc đánh đổi sự tự cải thiện không ngừng lấy một buổi tối tự do thuần khiết và tĩnh lặng."
+      }
+    ],
+    "note": "Cấu trúc 与其 A，我更倾向于 B được dùng để biểu thị sự so sánh lựa chọn phương án thay thế tối ưu. Tiếng Trung dùng cụm từ trực diện như 把日程完全留白 (để lịch trình hoàn toàn trống trắng) để diễn tả khái niệm không gian tự do thay vì dịch sát nghĩa đen.",
+    "challenge": "Hãy nói một phút bằng tiếng Anh hoặc tiếng Trung về một thứ bạn quyết định bỏ bớt tối nay để có thời gian nghỉ ngơi thực sự.",
+    "grammarFocus": "Sử dụng cấu trúc so sánh lựa chọn 与其 A，更倾向于 B để chỉ ra phương án hành động tối ưu.",
+    "vocabulary": [
+      "online certification course · 线上证书课程 · khóa học chứng chỉ trực tuyến",
+      "leave the schedule completely blank · 把日程完全留白 · để trống lịch trình hoàn toàn",
+      "relentless self-improvement · 不依不饶的自我提升 · sự tự hoàn thiện bản thân không ngừng"
+    ],
+    "wish": "Mong buổi tối nay mang lại cho bạn những phút giây thư thái tuyệt đối và một tâm hồn thật nhẹ nhàng, bình yên.",
+    "nightWish": "Khép lại một ngày nhiều suy ngẫm, chúc bạn chìm vào giấc ngủ sâu trong không gian tĩnh lặng và an lành nhất.",
+    "notification": {
+      "english": "Leave the schedule completely blank",
+      "chinese": "把日程完全留白让思绪漫游",
+      "vietnamese": "Để trống hoàn toàn lịch trình để tâm trí"
+    },
+    "generatedAt": "2026-12-11T08:36:21.203Z",
+    "generator": "gemini-3.5-flash-lite"
   }
 ]

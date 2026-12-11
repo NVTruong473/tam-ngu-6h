@@ -1386,6 +1386,27 @@
       "english": "Letting the evening unfold naturally.",
       "chinese": "让这个夜晚按它自己的方式展开。",
       "vietnamese": "Để buổi tối tự diễn ra theo cách của nó."
+    },
+    {
+      "id": "lesson-0199",
+      "title": "Bàn về việc duy trì nhịp thở ổn định trước áp lực công việc",
+      "english": "Pause for a steady breath.",
+      "chinese": "用平稳的呼吸锚定思绪。",
+      "vietnamese": "Dừng lại một nhịp thở ổn định."
+    },
+    {
+      "id": "lesson-0200",
+      "title": "Bàn về việc thiết lập ranh giới giao tiếp trong giờ nghỉ trưa",
+      "english": "Mute noon chat noise for quiet focus.",
+      "chinese": "将午间聊天静音以保持专注。",
+      "vietnamese": "Tắt tiếng chat trưa để giữ sự tập trung."
+    },
+    {
+      "id": "lesson-0201",
+      "title": "Bàn về việc buông bỏ lịch trình dày đặc để tìm lại không gian tự do vào buổi tối",
+      "english": "Leave the schedule completely blank",
+      "chinese": "把日程完全留白让思绪漫游",
+      "vietnamese": "Để trống hoàn toàn lịch trình để tâm trí"
     }
   ]
 }
