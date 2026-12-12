@@ -1407,6 +1407,27 @@
       "english": "Leave the schedule completely blank",
       "chinese": "把日程完全留白让思绪漫游",
       "vietnamese": "Để trống hoàn toàn lịch trình để tâm trí"
+    },
+    {
+      "id": "lesson-0202",
+      "title": "Bàn về việc thiết lập ranh giới thông tin trong các cuộc hội thoại buổi sáng",
+      "english": "Protect your focus with a polite nod.",
+      "chinese": "用微笑点头守护专注。",
+      "vietnamese": "Bảo vệ sự tập trung với nụ cười lịch sự."
+    },
+    {
+      "id": "lesson-0203",
+      "title": "Bàn về việc thiết lập khoảng lặng kỹ thuật số vào giữa trưa",
+      "english": "Enjoying a quiet offline noon break.",
+      "chinese": "享受一个真正离线的午间。",
+      "vietnamese": "Tận hưởng giờ trưa ngoại tuyến yên bình."
+    },
+    {
+      "id": "lesson-0204",
+      "title": "Bàn về việc thiết lập ranh giới cảm xúc sau ngày dài",
+      "english": "Rather than bringing friction home...",
+      "chinese": "与其把摩擦带回家里...",
+      "vietnamese": "Thay vì mang xích mích về nhà..."
     }
   ]
 }

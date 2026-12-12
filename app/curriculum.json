@@ -7233,5 +7233,125 @@
     },
     "generatedAt": "2026-12-11T08:36:21.203Z",
     "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0202",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "sentence",
+    "title": "Bàn về việc thiết lập ranh giới thông tin trong các cuộc hội thoại buổi sáng",
+    "context": "Một góc làm việc buổi sáng tĩnh lặng, đối thoại về việc giữ sự tập trung trước những cuộc trò chuyện xã giao không cần thiết.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Instead of getting dragged into endless morning gossip by the watercooler, I prefer protecting my early focus with a polite, smiling nod.",
+        "chinese": "与其在茶水间被无休止的早晨八卦拉扯，我更倾向于用一个礼貌的微笑点头来守护早期的专注。",
+        "pinyin": "yǔ qí zài chá shuǐ jiān bèi wú xiū zhǐ de zǎo chén bā guà lā chě, wǒ gèng qīng xiàng yú yòng yí gè lǐ mào de wēi xiào diǎn tóu lái shǒu hù zǎo qī de zhuān zhù.",
+        "vietnameseReading": "ỷ(3) chí(2) trai(4) chá(2) suấy(3) chiên(1) pây(4) ú(2) xưu(1) chỉ(3) tơ tảo(3) chân(2) bả(1) coa(4) la(1) chơ(3) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) yống(4) y(2) cợ(4) lỉ(3) mao(4) tơ uây(1) xiaô(4) điển(3) thâu(2) lai(2) sẩu(3) hù(4) tảo(3) chi(1) tơ chuai(1) chu(4)",
+        "vietnamese": "Thay vì bị lôi kéo vào những câu chuyện phiếm buổi sáng không hồi kết ở khu vực pha nước, tôi thiên về việc dùng một cái gật đầu mỉm cười lịch sự để bảo vệ sự tập trung buổi sớm."
+      }
+    ],
+    "note": "Bài học sử dụng cấu trúc so sánh lựa chọn 与其 A，更倾向于 B để thể hiện sự dịch chuyển từ hành động bị động sang cách ứng xử chủ động và tinh tế hơn trong môi trường công sở.",
+    "challenge": "Hãy tự nhủ câu này bằng tiếng Anh và tiếng Trung để nhắc nhở bản thân giữ vững ranh giới sự tập trung vào mỗi buổi sáng.",
+    "grammarFocus": "Cấu trúc so sánh lựa chọn 与其 A，更倾向于 B dùng để biểu thị sự so sánh lựa chọn phương án thay thế tối ưu và tinh tế hơn.",
+    "vocabulary": [
+      "watercooler gossip · 茶水间八卦 · chuyện phiếm ở khu nước",
+      "early focus · 早期专注 · sự tập trung buổi sớm",
+      "smiling nod · 微笑点头 · cái gật đầu mỉm cười"
+    ],
+    "wish": "Chúc bạn có một buổi sáng tràn đầy năng lượng bình An, làm chủ từng khoảng thời gian và bảo vệ trọn vẹn sự tập trung của chính mình.",
+    "nightWish": "Mong rằng đêm nay vạn vật đều chìm vào giấc ngủ êm đềm, gác lại mọi bận rộn để tâm hồn được ôm ấp trong sự tĩnh lặng sâu thẳm.",
+    "notification": {
+      "english": "Protect your focus with a polite nod.",
+      "chinese": "用微笑点头守护专注。",
+      "vietnamese": "Bảo vệ sự tập trung với nụ cười lịch sự."
+    },
+    "generatedAt": "2026-12-12T08:52:29.603Z",
+    "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0203",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "message",
+    "title": "Bàn về việc thiết lập khoảng lặng kỹ thuật số vào giữa trưa",
+    "context": "Nhắn tin chia sẻ với đồng nghiệp về cách ngắt kết nối internet để bảo vệ sự tĩnh lặng trong giờ nghỉ trưa.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Rather than letting endless work messages drain my mental energy during lunch, I prefer turning off my data connection to enjoy a truly offline noon hour.",
+        "chinese": "与其让无休止的工作信息在午餐时耗尽我的精神能量，我更倾向于关闭数据连接来享受一个真正离线的午间。",
+        "pinyin": "Yǔqí ràng wúxiūzhǐ de gōngzuò xìnxī zài wǔcān shí hàojìn wǒ de jīngshén néngliàng, wǒ gèng qīngxiàng yú guānbì shùjù liánjiē lái xiǎngshòu yígè zhēnzhèng líxiàn de wǔjiān.",
+        "vietnameseReading": "ỷ(3) chí(2) rang(4) ú(2) xưu(1) chỉ(3) tơ công(1) chuô(4) xin(4) xế(1) trai(4) uổ(3) can(1) sứ(2) hảo(4) cin(4) uổ(3) tơ cing(1) sấn(2) nẻng(2) liảng(4) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) cuan(1) pỉ(4) su(4) chu(4) liến(2) chie(1) lai(2) xiảng(3) sẩu(4) y(2) cợ(4) chên(1) chấng(4) lí(2) xiên(4) tơ uổ(3) chiên(1)",
+        "vietnamese": "Thay vì để những tin nhắn công việc vô tận vắt kiệt năng lượng tinh thần trong bữa trưa, tôi chọn tắt kết nối dữ liệu để tận hưởng một giờ trưa thực sự ngoại tuyến."
+      }
+    ],
+    "note": "Cấu trúc 与其 A，更倾向于 B được dùng để thể hiện sự từ bỏ một phương án bị động và lựa chọn hành động tối ưu hơn. Trong tiếng Anh, cấu trúc 'Rather than A, I prefer B' chuyển tải hoàn toàn tương đương sắc thái chủ động này.",
+    "challenge": "Hãy viết một tin nhắn ngắn gửi bạn bè chia sẻ về việc bạn chọn ngắt kết nối mạng trong giờ nghỉ trưa để tìm lại sự bình yên.",
+    "grammarFocus": "Cấu trúc so sánh lựa chọn 与其 A，更倾向于 B",
+    "vocabulary": [
+      "Rather than · 与其 · Thay vì",
+      "Mental energy · 精神能量 · Năng lượng tinh thần",
+      "Data connection · 数据连接 · Kết nối dữ liệu",
+      "Offline · 离线 · Ngoại tuyến",
+      "Noon hour · 午间 · Giờ trưa"
+    ],
+    "wish": "Chúc bạn có một buổi trưa thật tĩnh lặng và an yên, nơi tâm trí được sạc đầy năng lượng tích cực cho hành trình phía trước.",
+    "nightWish": "Mong đêm nay mang đến cho bạn những giấc mơ ngọt ngào, xua tan mọi bộn bề và ôm ấp lấy tâm hồn bạn trong sự bình yên.",
+    "notification": {
+      "english": "Enjoying a quiet offline noon break.",
+      "chinese": "享受一个真正离线的午间。",
+      "vietnamese": "Tận hưởng giờ trưa ngoại tuyến yên bình."
+    },
+    "generatedAt": "2026-12-12T08:52:56.814Z",
+    "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0204",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "dialogue",
+    "title": "Bàn về việc thiết lập ranh giới cảm xúc sau ngày dài",
+    "context": "Hai người đồng nghiệp trò chuyện vào buổi tối về cách khép lại những muộn phiền công việc trước khi về nhà.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Rather than bringing the friction of today's difficult meeting back into our quiet home, I prefer letting the evening breeze wash it away.",
+        "chinese": "与其把今天艰难会议的摩擦带回安静的家里，我更倾向于让晚风把它冲刷掉。",
+        "pinyin": "Yǔqí bǎ jīntiān jiānnán huìyì de mócā dài huí ānjìng de jiālǐ, wǒ gèng qīngxiàng yú ràng wǎn fēng bǎ tā chōngshuā diào.",
+        "vietnameseReading": "ỷ(3) chí(2) bả(3) cin(1) thêm(1) chiên(1) nan(2) huây(4) i(4) tơ mố(2) xa(1) đai(4) huây(2) an(1) chỉng(4) tơ chia(1) lỉ(3) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) rang(4) uản(3) phêng(1) bả(3) tha(1) chông(1) soa(1) điao(4)",
+        "vietnamese": "Thay vì mang những xích mích từ cuộc họp khó khăn hôm nay về ngôi nhà yên bình, tôi thích để cơn gió chiều thổi bay chúng đi."
+      },
+      {
+        "speaker": "B",
+        "english": "That sounds wonderfully restorative, whereas I often struggle to leave those unresolved arguments behind.",
+        "chinese": "听起来有极佳的恢复效果，而我却常常难以把那些未解的争论抛在脑后。",
+        "pinyin": "Tīng qǐlái yǒu jíjiā de huīfù xiàoguǒ, ér wǒ què chángcháng nányǐ bǎ nàxiē wèijiě de zhēnglùn pāo zài nǎohòu.",
+        "vietnameseReading": "thinh(1) chỉ(3) lai(2) iểu(3) chí(2) chia(1) tơ huy(1) phu(4) xiaô(4) cuổ(3) ơ(2) uổ(3) chiết(4) chang(2) chang(2) nan(2) ỉ(3) bả(3) na(4) xiế(1) uây(4) chie(3) tơ chấng(1) luân(4) pao(1) trai(4) nào(3) hâu(4)",
+        "vietnamese": "Nghe có vẻ phục hồi năng lượng tuyệt vời, trong khi tôi thường phải vật lộn để gạt bỏ những tranh cãi chưa có hồi kết đó lại phía sau."
+      },
+      {
+        "speaker": "A",
+        "english": "It is simply a matter of drawing a firm line so our personal sanctuary stays untouched by outside pressure.",
+        "chinese": "这纯粹是画一条坚定界限的问题，好让我们的私人庇护所不受外界压力的侵扰。",
+        "pinyin": "Zhè chúncuì shì huà yī tiáo jiāndìng jièxiàn de wèntí, hǎo ràng wǒmen de sīrén bìhùsuǒ bù shōuwàijiè yālì de qīnrǎo.",
+        "vietnameseReading": "chè(4) chuân(2) chuy(4) sứ(4) hua(4) i(1) thiáo(2) chiên(1) tìng(4) chie(4) xiên(4) tơ uên(4) thí(2) hảo(3) rang(4) uổ(3) mần tơ sư(1) rấn(2) pỉ(4) hù(4) suổ(3) pu(4) sấu(1) uải(4) chie(4) ia(1) li(4) tơ chín(1) rao(3)",
+        "vietnamese": "Đó đơn giản là việc vạch ra một ranh giới vững chắc để không gian riêng tư của chúng ta không bị áp lực bên ngoài xâm phạm."
+      }
+    ],
+    "note": "Bài học sử dụng cấu trúc so sánh 与其 A，更倾向于 B để diễn tả sự dịch chuyển từ việc bị cảm xúc chi phối sang chủ động lựa chọn buông bỏ. Điểm thú vị trong tiếng Trung là từ 摩擦 (mócā) miêu tả sự cọ xát, bất đồng rất hình tượng.",
+    "challenge": "Hãy ghi âm lại ba câu hội thoại trên với tốc độ tự nhiên, chú ý nhấn mạnh vào cụm từ chỉ sự lựa chọn 与其... 更倾向于...",
+    "grammarFocus": "Cấu trúc so sánh 与其 A，更倾向于 B dùng để biểu thị sự so sánh lựa chọn phương án thay thế tối ưu hơn.",
+    "vocabulary": [
+      "friction · 摩擦 · xích mích",
+      "restorative · 恢复效果 · phục hồi năng lượng",
+      "sanctuary · 庇护所 · không gian ẩn náu"
+    ],
+    "wish": "Chúc bạn có một buổi tối thật tĩnh lặng, gác lại mọi bận rộn để tâm hồn được nghỉ ngơi trọn vẹn.",
+    "nightWish": "Mong bạn khép lại ngày dài trong sự bình yên sâu thẳm, chìm vào giấc ngủ êm đềm và những giấc mơ ngọt ngào.",
+    "notification": {
+      "english": "Rather than bringing friction home...",
+      "chinese": "与其把摩擦带回家里...",
+      "vietnamese": "Thay vì mang xích mích về nhà..."
+    },
+    "generatedAt": "2026-12-12T08:54:31.588Z",
+    "generator": "gemini-3.5-flash-lite"
   }
 ]
