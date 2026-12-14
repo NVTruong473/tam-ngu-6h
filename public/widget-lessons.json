@@ -1449,6 +1449,27 @@
       "english": "Turn off screens to find evening peace.",
       "chinese": "关掉屏幕去寻找晚间的平静。",
       "vietnamese": "Tắt màn hình để tìm lại sự bình yên."
+    },
+    {
+      "id": "lesson-0208",
+      "title": "Bàn về việc thiết lập ranh giới giao tiếp trong các buổi họp sáng",
+      "english": "Choose quality over noise in meetings.",
+      "chinese": "在会议中选择质量而非噪音。",
+      "vietnamese": "Chọn chất lượng thay vì ồn ào trong họp."
+    },
+    {
+      "id": "lesson-0209",
+      "title": "Bàn về việc thiết lập không gian tĩnh tại để xử lý dữ liệu phức tạp vào buổi trưa",
+      "english": "Choose quiet focus over noisy offices.",
+      "chinese": "选择宁静专注而非喧闹办公室。",
+      "vietnamese": "Chọn sự tập trung yên tĩnh thay vì ồn ào."
+    },
+    {
+      "id": "lesson-0210",
+      "title": "Bàn về việc buông bỏ những lo toan vụn vặt trước khi khép lại ngày dài",
+      "english": "Instead of letting worries steal sleep",
+      "chinese": "与其让忧虑偷走睡眠",
+      "vietnamese": "Thay vì để lo âu đánh cắp giấc ngủ"
     }
   ]
 }
