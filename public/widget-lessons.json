@@ -1554,6 +1554,27 @@
       "english": "Leave today's pressure behind in dusk.",
       "chinese": "把今天的压力留在暮色中。",
       "vietnamese": "Gác lại áp lực hôm nay vào hoàng hôn."
+    },
+    {
+      "id": "lesson-0223",
+      "title": "Bàn về việc duy trì sự điềm tĩnh và chủ động trong việc giải quyết các thách thức buổi sáng",
+      "english": "Tackling morning surprises calmly.",
+      "chinese": "平静处理早晨的意外挑战。",
+      "vietnamese": "Bình tĩnh xử lý mọi thử thách buổi sáng."
+    },
+    {
+      "id": "lesson-0224",
+      "title": "Bàn về việc duy trì phong độ làm việc điềm tĩnh trong thời gian bận rộn buổi trưa",
+      "english": "Protecting noon focus with calm rhythm",
+      "chinese": "以平静节奏守护午间专注",
+      "vietnamese": "Giữ vững sự tập trung tĩnh tại buổi trưa"
+    },
+    {
+      "id": "lesson-0225",
+      "title": "Bàn về việc buông bỏ áp lực kiểm soát kết quả dự án vào buổi tối",
+      "english": "Let uncertainties rest until tomorrow.",
+      "chinese": "让不确定性留到明天再安顿。",
+      "vietnamese": "Để những điều chưa chắc chắn nghỉ ngơi."
     }
   ]
 }
