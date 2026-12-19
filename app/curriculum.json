@@ -8234,5 +8234,73 @@
     },
     "generatedAt": "2026-12-18T21:20:59.764Z",
     "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0226",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "sentence",
+    "title": "Bàn về việc thiết lập ranh giới giao tiếp trong môi trường làm việc nhóm buổi sáng",
+    "context": "Một góc làm việc buổi sáng tại văn phòng khi bạn muốn chủ động bảo vệ sự tập trung trước những cuộc trò chuyện lan man.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Instead of getting pulled into morning office gossip, I prefer diving straight into my priority task with an undisturbed focus.",
+        "chinese": "与其被卷入早晨的办公室闲聊，我更倾向于带着不受干扰的专注直接投入我的优先任务。",
+        "pinyin": "Yǔqí bèi juǎnrù zǎochén de bàngōngshì xiánliáo, wǒ gèng qīngxiàng yú dàizhe bù shòu gǎnrǎo de zhuānzhù zhíjiē tóurù wǒ de yōuxiān rènwù.",
+        "vietnameseReading": "ỷ(3) chí(2) pây(4) choan(3) rú(4) tảo(3) chân(2) tơ ban(4) công(1) sứ(4) xiên(2) lẹo(2) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) đai(4) chơ pu(4) sẩu(4) cản(3) rao(3) tơ chuai(1) chu(4) chí(2) chie(1) thâu(2) rú(4) uổ(3) tơ iêu(1) xiên(1) rần(4) uô(4)",
+        "vietnamese": "Thay vì bị cuốn vào những câu chuyện phiếm buổi sáng ở văn phòng, tôi thích đắm mình ngay vào nhiệm vụ ưu tiên với sự tập trung không bị làm phiền hơn."
+      }
+    ],
+    "note": "Cấu trúc so sánh lựa chọn 与其 A，更倾向于 B giúp thể hiện rõ sự dịch chuyển từ việc bị động sa đà vào môi trường xung quanh sang việc chủ động bảo vệ không gian làm việc cá nhân.",
+    "challenge": "Hãy viết và đọc to một câu dùng cấu trúc 与其 A，更倾向于 B để nói về cách bạn bảo vệ sự tập trung trong buổi sáng.",
+    "grammarFocus": "Sử dụng cấu trúc so sánh lựa chọn 与其 A，更倾向于 B để thể hiện sự dịch chuyển nhận thức và hành động sang phương án tối ưu hơn.",
+    "vocabulary": [
+      "office gossip · 办公室闲聊 · chuyện phiếm văn phòng",
+      "undisturbed focus · 不受干扰的专注 · sự tập trung không bị làm phiền",
+      "priority task · 优先任务 · nhiệm vụ ưu tiên"
+    ],
+    "wish": "Chúc bạn có một buổi sáng tràn đầy năng lượng, giữ vững nhịp làm việc điềm tĩnh và hoàn thành những mục tiêu quan trọng nhất.",
+    "nightWish": "Mong rằng khi màn đêm buông xuống, mọi mệt mỏi trong ngày sẽ tan biến, nhường chỗ cho giấc ngủ sâu và bình yên.",
+    "notification": {
+      "english": "Protect your morning focus from gossip.",
+      "chinese": "守护早晨专注远离闲聊。",
+      "vietnamese": "Bảo vệ sự tập trung khỏi chuyện phiếm."
+    },
+    "generatedAt": "2026-12-19T20:21:44.609Z",
+    "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0227",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "message",
+    "title": "Bàn về việc thiết lập không gian tĩnh lặng để thưởng thức bữa trưa",
+    "context": "Một góc nhỏ yên tĩnh giữa giờ nghỉ trưa, nơi bạn chọn cách tận hưởng bữa ăn thay vì vội vã.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Instead of rushing through lunch while staring at emails, I prefer savoring a quiet bowl of soup to let my mind unwind.",
+        "chinese": "与其匆忙吃完午饭并盯着电子邮件，我更倾向于品尝一碗安静的汤来让思绪放松。",
+        "pinyin": "Yǔqí cōngmáng chī wán wǔfàn bìng dīngzhe diànzǐ yóujiàn, wǒ gèng qīngxiàng yú pǐncháng yī wǎn ānjìng de tāng lái ràng sīxù fàngsōng.",
+        "vietnameseReading": "ỷ(3) chí(2) châu(1) máng(2) chư(1) oản(2) uổ(3) phan(4) bỉng(4) tìng(1) chơ tiển(4) chủy(3) iêu(2) chiên(4) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) pín(3) chang(2) i(1) uản(3) an(1) chỉng(4) tơ tháng(1) lai(2) rang(4) sư(1) sy(4) phang(4) súng(1)",
+        "vietnamese": "Thay vì ăn vội bữa trưa và nhìn chằm chằm vào email, tôi thích thưởng thức một bát canh yên tĩnh để thả lỏng tâm trí."
+      }
+    ],
+    "note": "Cấu trúc 与其 A，更倾向于 B dùng để thể hiện sự lựa chọn phương án thay thế tối ưu, giúp làm nổi bật quyết định bảo vệ năng lượng cá nhân trong giờ nghỉ trưa.",
+    "challenge": "Hãy viết hoặc nói một câu bằng tiếng Anh và tiếng Trung kể về cách bạn chọn một bữa trưa tĩnh lặng để nạp lại năng lượng.",
+    "grammarFocus": "Sử dụng cấu trúc so sánh lựa chọn 与其 A，更倾向于 B để chỉ ra phương án thay thế tối ưu cho thời gian nghỉ trưa.",
+    "vocabulary": [
+      "Instead of · 与其 · Thay vì",
+      "Savor · 品尝 · Thưởng thức",
+      "Unwind · 放松 · Thả lỏng"
+    ],
+    "wish": "Chúc bạn có một buổi trưa thật tĩnh tại, nơi từng hơi thở và thìa canh mang lại nguồn năng lượng trong lành và thư thái.",
+    "nightWish": "Khi màn đêm buông xuống, mong bạn khép lại mọi bận rộn để chìm vào giấc ngủ sâu và bình yên nhất.",
+    "notification": {
+      "english": "Savor a quiet lunch to unwind.",
+      "chinese": "品尝安静午餐以放松身心。",
+      "vietnamese": "Thưởng thức bữa trưa yên tĩnh để thư giãn."
+    },
+    "generatedAt": "2026-12-19T20:25:03.241Z",
+    "generator": "gemini-3.5-flash-lite"
   }
 ]
