@@ -8302,5 +8302,123 @@
     },
     "generatedAt": "2026-12-19T20:25:03.241Z",
     "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0228",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "dialogue",
+    "title": "Bàn về việc thiết lập ranh giới giao tiếp trong buổi chiều",
+    "context": "Hai đồng nghiệp trò chuyện vào giờ làm việc buổi chiều về việc giữ gìn sự tập trung trước những xao lãng xung quanh.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Rather than getting drawn into the afternoon office chatter by the desk, I prefer keeping my focus locked on the final report.",
+        "chinese": "与其在办公桌旁被下午的办公室闲聊拉进去，我更倾向于把注意力锁定在最终报告上。",
+        "pinyin": "Yǔqí zài bàngōngzhuō páng bèi xiàwǔ de bàngōngshì xiánliáo lā jìn qù, wǒ gèng qīngxiàng yú bǎ zhù yì lì suǒ dìng zài zuìzhōng bàogào shàng.",
+        "vietnameseReading": "ỷ(3) chí(2) trai(4) ban(4) công(1) truô(1) páng(2) pây(4) xia(4) uổ(3) tơ ban(4) công(1) sứ(4) xiên(2) lẹo(2) la(1) cin(4) chiệu(4) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) bả(3) chu(4) i(4) li(4) suổ(3) tìng(4) trai(4) chuây(4) trung(1) pao(4) cao(4) sang(4)",
+        "vietnamese": "Thay vì bị cuốn vào những lời trò chuyện phiếm ở văn phòng vào buổi chiều ngay tại bàn làm việc, tôi thích giữ sự chú ý dán chặt vào bản báo cáo cuối cùng hơn."
+      },
+      {
+        "speaker": "B",
+        "english": "That sounds remarkably disciplined, whereas my instinct is always to listen in and lose my workflow.",
+        "chinese": "听起来极其自律，而我的本能总是忍不住去听然后弄丢工作流。",
+        "pinyin": "Tīng qǐlái jíqí zìlǜ, ér wǒ de běnnéng zǒngshì rěn bú zhù qù tīng ránhòu nòng diū gōngzuò liú.",
+        "vietnameseReading": "thinh(1) chỉ(3) lai(2) chí(2) chí(2) tư(4) lu(4) ơ(2) uổ(3) tơ pẩn(3) nẻng(2) chung(3) sứ(4) rấn(3) pu(2) chu(4) chiệu(4) thinh(1) ran(2) hâu(4) nòng(4) điêu(1) công(1) chuô(4) liu(2)",
+        "vietnamese": "Nghe có vẻ cực kỳ kỷ luật, trong khi bản thân tôi luôn có bản năng muốn hóng chuyện và thế là đánh mất dòng chảy công việc."
+      },
+      {
+        "speaker": "A",
+        "english": "It is simply a matter of drawing a clear boundary so our afternoon productivity stays intact.",
+        "chinese": "这纯粹是画一条清晰边界的问题，好让我们的下午生产力保持完好。",
+        "pinyin": "Zhè chúncuì shì huà yī tiáo qīngxī biānjiè de wèntí, hǎo ràng wǒmen de xiàwǔ shēngchǎnlì bǎochí wánhǎo.",
+        "vietnameseReading": "chè(4) chuân(2) chuy(4) sứ(4) hua(4) i(1) thiáo(2) ch'ing(1) xế(1) pien(1) chie(4) tơ uên(4) thí(2) hảo(3) rang(4) uổ(3) mần tơ xia(4) uổ(3) sâng(1) chan(3) li(4) bả(3) chí(2) oản(2) hảo(3)",
+        "vietnamese": "Đó đơn giản là vấn đề vạch ra một ranh giới rõ ràng để năng suất làm việc buổi chiều của chúng ta được trọn vẹn."
+      }
+    ],
+    "note": "Bài học sử dụng cấu trúc so sánh lựa chọn 与其 A，更倾向于 B để chỉ ra phương án hành động tối ưu nhằm bảo vệ sự tập trung vào buổi chiều. Tiếng Anh dùng 'Rather than A, I prefer B' để diễn đạt ý tương đương.",
+    "challenge": "Hãy nói một câu bằng tiếng Trung hoặc tiếng Anh sử dụng cấu trúc 与其 A，更倾向于 B để nói về việc bạn chọn làm việc tĩnh lặng thay vì tham gia vào một cuộc bàn tán nào đó.",
+    "grammarFocus": "Sử dụng cấu trúc so sánh lựa chọn 与其 A，更倾向于 B để xác lập phương án tối ưu trong giao tiếp.",
+    "vocabulary": [
+      "Rather than · 与其 · Thay vì",
+      "prefer · 更倾向于 · Thích hơn",
+      "productivity · 生产力 · Năng suất"
+    ],
+    "wish": "Chúc bạn giữ được sự tĩnh tại và năng suất trọn vẹn trong suốt buổi chiều.",
+    "nightWish": "Mong màn đêm buông xuống sẽ xua tan mọi mệt mỏi, mang lại cho bạn một giấc ngủ thật sâu và bình yên.",
+    "notification": {
+      "english": "Keep your focus locked on the task.",
+      "chinese": "把注意力锁定在最终报告上。",
+      "vietnamese": "Giữ sự chú ý dán chặt vào công việc."
+    },
+    "generatedAt": "2026-12-20T20:41:01.154Z",
+    "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0229",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "sentence",
+    "title": "Bàn về việc duy trì sự tập trung sâu trong môi trường cồng kềnh thông tin",
+    "context": "Trong bối cảnh dòng chảy thông tin ngập tràn, việc giữ cho tâm trí không bị phân tán là một thử thách lớn.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Instead of letting endless morning digital noise shatter my mental bandwidth, I prefer carving out a quiet sanctuary of deep focus.",
+        "chinese": "与其让无休止的早晨数字噪音粉碎我的精神带宽，我更倾向于开辟一个深度专注的安静庇护所。",
+        "pinyin": "Yǔqí ràng wúxiūzhǐ de zǎochén shùzì záoyīn fěnsuì wǒ de jīngshén dàikuān, wǒ gèng qīngxiàng yú kāipì yígè shēndù zhuānzhù de ānjìng bìhùsuǒ.",
+        "vietnameseReading": "ỷ(3) chí(2) rang(4) ú(2) xưu(1) chỉ(3) tơ tảo(3) chân(2) su(4) tư(4) tảo(2) y(1) phân(3) suý(4) uổ(3) tơ cing(1) sấn(2) đai(4) khuân(1) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) khai(1) pi(4) y(2) cợ(4) sên(1) tu(4) chuai(1) chu(4) tơ an(1) chỉng(4) pỉ(4) hù(4) suổ(3)",
+        "vietnamese": "Thay vì để tiếng ồn kỹ thuật số buổi sáng vô tận phá nát băng thông tinh thần, tôi thích tạo ra một chốn bình yên tập trung sâu."
+      }
+    ],
+    "note": "Cấu trúc 与其 A，更倾向于 B thể hiện rõ việc lựa chọn phương án thay thế tối ưu. Câu tiếng Anh dùng 'carving out a quiet sanctuary' để diễn đạt ý tạo lập không gian tĩnh lặng một cách sinh động.",
+    "challenge": "Hãy viết hoặc nói một đoạn ngắn (1-2 phút) chia sẻ cách bạn tự tạo cho mình một khoảng không gian tập trung giữa bộn bề thông tin.",
+    "grammarFocus": "Sử dụng cấu trúc so sánh lựa chọn 与其 A，更倾向于 B để chỉ ra phương án hành động tối ưu.",
+    "vocabulary": [
+      "digital noise · 数字噪音 · tiếng ồn kỹ thuật số",
+      "mental bandwidth · 精神带宽 · băng thông tinh thần",
+      "sanctuary · 庇护所 · chốn bình yên"
+    ],
+    "wish": "Chúc bạn có một buổi sáng tràn đầy năng lượng tỉnh thức và giữ vững khoảng không gian bìnhyên cho riêng mình.",
+    "nightWish": "Mong rằng khi màn đêm buông xuống, những ồn ào ngoài kia sẽ lùi lại để nhường chỗ cho giấc ngủ sâu bình yên.",
+    "notification": {
+      "english": "Protect your focus from digital noise.",
+      "chinese": "守护专注免受数字噪音干扰。",
+      "vietnamese": "Bảo vệ sự tập trung khỏi tiếng ồn."
+    },
+    "generatedAt": "2026-12-20T20:41:17.165Z",
+    "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0230",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "message",
+    "title": "Bàn về việc thiết lập ranh giới năng lượng trong không gian làm việc giữa trưa",
+    "context": "Tin nhắn giữa hai đồng nghiệp bàn về cách từ chối khéo các buổi giao lưu tốn sức vào giờ nghỉ trưa để giữ lại năng lượng cho buổi chiều.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Rather than joining the noisy midday socializing just to fit in, I prefer retreating to my quiet desk to preserve my mental energy.",
+        "chinese": "与其为了合群而加入嘈杂的午间社交，我更倾向于退回安静的座位来保存精神能量。",
+        "pinyin": "Yǔqí wèile héqún ér jiārù cáozá de wǔjiān shèjiāo, wǒ gèng qīngxiàng yú tuì huí ānjìng de zuòwèi lái bǎocún jīngshén néngliàng.",
+        "vietnameseReading": "ỷ(3) chí(2) uây(4) lơ hứa(2) xuân(2) ơ(2) chia(1) rú(4) thảo(2) trá(2) tơ uổ(3) chiên(1) sơ(4) chia(1) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) thuy(4) huây(2) an(1) chỉng(4) tơ chuô(4) uây(4) lai(2) bả(3) xuân(2) cing(1) sấn(2) nẻng(2) liảng(4)",
+        "vietnamese": "Thay vì tham gia giao lưu ồn ào giữa trưa chỉ để hòa nhập, tôi thích rút về bàn làm việc yên tĩnh để bảo toàn năng lượng tinh thần hơn."
+      }
+    ],
+    "note": "Bài học sử dụng cấu trúc so sánh lựa chọn 与其 A，更倾向于 B để thể hiện việc chủ động chọn phương án tối ưu hơn thay vì làm theo áp lực tập thể.",
+    "challenge": "Hãy viết một đoạn tin nhắn ngắn nêu rõ lý do bạn chọn nghỉ ngơi một mình vào giờ trưa thay vì tham gia các hoạt động chung.",
+    "grammarFocus": "Cấu trúc so sánh lựa chọn 与其 A，更倾向于 B",
+    "vocabulary": [
+      "socializing · 社交 · giao lưu xã hội",
+      "preserve · 保存 · bảo tồn",
+      "mental energy · 精神能量 · năng lượng tinh thần"
+    ],
+    "wish": "Chúc bạn có một buổi trưa thật tĩnh lặng và ấm áp, tự do tái tạo năng lượng cho phần còn lại của ngày.",
+    "nightWish": "Mong rằng màn đêm buông xuống sẽ mang theo mọi muộn phiền, trao trả lại cho bạn không gian bình yên trọn vẹn.",
+    "notification": {
+      "english": "I prefer preserving my midday energy.",
+      "chinese": "我更倾向于保存午间能量。",
+      "vietnamese": "Tôi thích bảo toàn năng lượng buổi trưa."
+    },
+    "generatedAt": "2026-12-20T20:41:38.897Z",
+    "generator": "gemini-3.5-flash-lite"
   }
 ]
