@@ -1610,6 +1610,20 @@
       "english": "I prefer preserving my midday energy.",
       "chinese": "我更倾向于保存午间能量。",
       "vietnamese": "Tôi thích bảo toàn năng lượng buổi trưa."
+    },
+    {
+      "id": "lesson-0231",
+      "title": "Bàn về việc thiết lập không gian tĩnh tại để xem xét lại các mục tiêu buổi tối",
+      "english": "Pause for a quiet moment of reflection.",
+      "chinese": "停顿片刻，静静思考。",
+      "vietnamese": "Dừng lại một chút để suy ngẫm."
+    },
+    {
+      "id": "lesson-0232",
+      "title": "Bàn về việc thiết lập khoảng không tĩnh tại để suy ngẫm vào buổi sáng",
+      "english": "Sipping tea in quiet contemplation.",
+      "chinese": "在安静的沉思中品茶。",
+      "vietnamese": "Thưởng trà trong sự chiêm nghiệm yên bình."
     }
   ]
 }
