@@ -8644,5 +8644,39 @@
     },
     "generatedAt": "2026-12-22T22:12:50.523Z",
     "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0236",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "message",
+    "title": "Bàn về việc thiết lập không gian tĩnh lặng vào giờ nghỉ trưa",
+    "context": "Một nhân viên văn phòng chia sẻ góc nhìn chọn lựa sự yên bình thay vì tham gia những buổi chuyện phiếm ồn ào lúc giữa trưa.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Instead of joining the buzzing crowd at the cafeteria tables during the lunch hour, I prefer sitting quietly by the window with a simple homemade meal.",
+        "chinese": "与其在午休时间加入食堂里嗡嗡的喧闹人群，我更倾向于带着简单的自制便当静静地坐在窗边。",
+        "pinyin": "Yǔqí zài wǔxiū shíjiān jiārù shítáng lǐ wēngwēng de xuānnào rénqún, wǒ gèng qīngxiàng yú dàizhe jiǎndān de zìzhì biàndāng jìngjìng de zuò zài chuāng biān.",
+        "vietnameseReading": "ỷ(3) chí(2) trai(4) uổ(3) xưu(1) sứ(2) chiên(1) chia(1) rú(4) sứ(2) tháng(2) lỉ(3) uâng(1) uâng(1) tơ suản(1) nào(4) rấn(2) xuân(2) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) đai(4) chơ chien(3) tan(1) tơ tư(4) trư(4) piên(4) tang(1) chỉng(4) chỉng(4) tơ chuô(4) trai(4) choang(1) pien(1)",
+        "vietnamese": "Thay vì gia nhập đám đông ồn ào ở nhà ăn trong giờ nghỉ trưa, tôi thích ngồi yên lặng bên cửa sổ với bữa ăn tự chuẩn bị đơn giản hơn."
+      }
+    ],
+    "note": "Cấu trúc 与其 A，更倾向于 B diễn tả sự so sánh lựa chọn phương án thay thế tối ưu. Trong tiếng Anh, cấu trúc Instead of... I prefer... thể hiện sự ưu tiên rõ ràng cho không gian cá nhân.",
+    "challenge": "Hãy viết hoặc nói một câu bằng tiếng Anh và tiếng Trung về việc bạn chọn làm gì để giữ sự bình yên vào giờ nghỉ trưa.",
+    "grammarFocus": "Cấu trúc so sánh lựa chọn 与其 A，更倾向于 B",
+    "vocabulary": [
+      "lunch hour · 午休时间 · giờ nghỉ trưa",
+      "homemade meal · 自制便当 · bữa ăn tự làm",
+      "quietly · 静静地 · một cách yên lặng"
+    ],
+    "wish": "Chúc bạn có một buổi trưa thật tĩnh lặng và tái tạo đầy đủ năng lượng cho phần còn lại của ngày.",
+    "nightWish": "Khép lại một ngày dài với sự bình yên trọn vẹn, chúc bạn chìm vào giấc ngủ sâu và êm đềm.",
+    "notification": {
+      "english": "I prefer sitting quietly by the window.",
+      "chinese": "我更倾向于静静地坐在窗边。",
+      "vietnamese": "Tôi thích ngồi yên lặng bên cửa sổ."
+    },
+    "generatedAt": "2026-12-23T22:03:18.567Z",
+    "generator": "gemini-3.5-flash-lite"
   }
 ]
