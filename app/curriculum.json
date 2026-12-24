@@ -8678,5 +8678,97 @@
     },
     "generatedAt": "2026-12-23T22:03:18.567Z",
     "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0237",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "dialogue",
+    "title": "Bàn về việc buông bỏ kỳ vọng hoàn hảo để tận hưởng buổi tối",
+    "context": "Hai người bạn trò chuyện vào lúc chạng vạng về việc thôi ép bản thân phải hoàn thành mọi việc một cách hoàn hảo trước khi đi ngủ.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Rather than chasing an elusive standard of absolute perfection tonight, I prefer letting the minor flaws in my routine stand as they are.",
+        "chinese": "与其今晚追逐绝对完美的虚幻标准，我更倾向于让日常里的小瑕疵保持原样。",
+        "pinyin": "yǔ qí jīn wǎn zhuī zhú jué duì wán měi de xū huàn biāo zhǔn, wǒ gèng qīng xiàng yú ràng rì cháng lǐ de xiǎo xiá cī bǎo chí yuán yàng.",
+        "vietnameseReading": "ỷ(3) chí(2) cin(1) uản(3) truây(1) chu(2) chié(2) tuy(4) oản(2) mây(3) tơ sy(1) hoản(4) piao(1) chủn(3) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) rang(4) rư(4) chang(2) lỉ(3) tơ xẻo(3) xia(2) cứ(1) bả(3) chí(2) uản(2) iang(4)",
+        "vietnamese": "Thay vì theo đuổi tiêu chuẩn hoàn hảo tuyệt đối đầy ảo ảnh tối nay, tôi thích để những hạt sạn nhỏ trong sinh hoạt thường ngày cứ ở nguyên dạng của chúng."
+      },
+      {
+        "speaker": "B",
+        "english": "That sounds wonderfully liberating, whereas my old habit was endlessly polishing every single detail until the clock struck three.",
+        "chinese": "听起来极具解放感，而我过去的习惯却是无休止地打磨每一个细节直到敲响三点钟。",
+        "pinyin": "tīng qǐ lái jí jù jiě fàng gǎn, ér wǒ guò qù de xí guàn què shì wú xiū zhǐ de dǎ mó měi yí gè xì jié zhí dào qiāo xiǎng sān diǎn zhōng.",
+        "vietnameseReading": "thinh(1) chỉ(3) lai(2) chí(2) chu(4) chie(3) phang(4) cản(3) ơ(2) uổ(3) cuô(4) chiệu(4) tơ si(2) cuản(4) chiết(4) sứ(4) ú(2) xưu(1) chỉ(3) tơ tả(3) mố(2) mây(3) y(2) cợ(4) xì(4) ciế(2) chí(2) tao(4) xiao(1) xiảng(3) san(1) điển(3) trung(1)",
+        "vietnamese": "Nghe thật giải phóng làm sao, trong khi thói quen cũ của tôi là cứ mải miết mài giũa từng chi tiết nhỏ cho đến khi đồng hồ điểm ba giờ."
+      },
+      {
+        "speaker": "A",
+        "english": "It is simply a matter of trading compulsive self-correction for a quiet evening of genuine mental release.",
+        "chinese": "这纯粹是用强迫性的自我纠错去换取一个真正心理释放的安静夜晚。",
+        "pinyin": "zhè chún cuì shì yòng qiǎng pò xìng de zì wǒ jiū cuò qù huàn qǔ yí gè zhēn zhèng xīn lǐ shì fàng de ān jìng yè wǎn.",
+        "vietnameseReading": "chè(4) chuân(2) chuy(4) sứ(4) yống(4) xiang(3) pô(4) xíng(4) tơ tư(4) uổ(3) chiêu(1) cuốc(4) chiệu(4) hoản(4) chủ(3) y(2) cợ(4) chên(1) chấng(4) xin(1) lỉ(3) sứ(4) phang(4) tơ an(1) chỉng(4) yê(4) uản(3)",
+        "vietnamese": "Đó đơn giản là việc đánh đổi sự tự sửa lỗi cưỡng chế lấy một buổi tối yên bình với sự giải tỏa tâm lý đích thực."
+      },
+      {
+        "speaker": "B",
+        "english": "Perhaps tonight I shall finally close my desk drawer early and let my weary mind truly exhale.",
+        "chinese": "也许今晚我终于可以早早合上书桌抽屉，让疲惫的思绪真正呼出一口气。",
+        "pinyin": "yě xǔ jīn wǎn wǒ zhōng yú kě yǐ zǎo zǎo hé shàng shū zhuō chōu tì, ràng pí bèi de sī xù zhēn zhèng hū chū yì kǒu qì.",
+        "vietnameseReading": "iê(3) sy(3) cin(1) uản(3) uổ(3) trung(1) ý(2) khể(3) ỉ(3) tảo(3) tảo(3) hứa(2) sang(4) su(1) truô(1) châu(1) thí(4) rang(4) pi(2) pây(4) tơ sư(1) sy(4) chên(1) chấng(4) hú(1) chu(1) i(4) cấu(3) chỉ(4)",
+        "vietnamese": "Có lẽ tối nay cuối cùng tôi cũng sẽ khép lại ngăn bàn từ sớm và để tâm trí mệt mỏi của mình thực sự thở phào nhẹ nhõm."
+      }
+    ],
+    "note": "Cấu trúc 与其 A，更倾向于 B được sử dụng để thể hiện sự dịch chuyển lựa chọn phương án thay thế tối ưu hơn. Trong tiếng Trung, cụm 虚幻标准 dùng để chỉ tiêu chuẩn ảo ảnh, còn tiếng Anh dùng elusive standard để diễn tả sự khó nắm bắt.",
+    "challenge": "Hãy nói một câu bằng cả tiếng Anh và tiếng Trung về việc bạn buông bỏ việc hoàn thành danh sách công việc dư thừa để đi ngủ sớm vào tối nay.",
+    "grammarFocus": "Sử dụng cấu trúc so sánh lựa chọn 与其 A，更倾向于 B kết hợp các cụm từ chỉ trạng thái tâm lý buông bỏ áp lực hoàn hảo.",
+    "vocabulary": [
+      "elusive standard · 虚幻标准 · tiêu chuẩn ảo ảnh",
+      "compulsive self-correction · 强迫性的自我纠错 · sự tự sửa lỗi cưỡng chế",
+      "mental release · 心理释放 · giải tỏa tâm lý"
+    ],
+    "wish": "Mong màn đêm dịu dàng gột rửa mọi áp lực, trao trả lại cho bạn không gian tĩnh lặng và hơi ấm bình yên của riêng mình.",
+    "nightWish": "Khép lại muôn vàn suy nghĩ bộn bề, chúc bạn chìm vào giấc ngủ sâu trong vòng tay êm đềm của sự tĩnh mịch.",
+    "notification": {
+      "english": "Trading perfection for evening release.",
+      "chinese": "用追求完美换取夜晚释放。",
+      "vietnamese": "Đổi sự hoàn hảo lấy sự tự do tối nay."
+    },
+    "generatedAt": "2026-12-24T22:08:34.983Z",
+    "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0238",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "sentence",
+    "title": "Bàn về việc thiết lập ranh giới giao tiếp trong hành trình di chuyển buổi sáng",
+    "context": "Trên chuyến tàu điện ngầm đông đúc buổi sáng, khi có người muốn bắt chuyện vô cớ.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Rather than getting drawn into a random morning conversation on a crowded train, I prefer keeping my eyes fixed on my book.",
+        "chinese": "与其在拥挤的列车上被拉入随机的早晨对话，我更倾向于把视线固定在书本上。",
+        "pinyin": "Yǔqí zài yǒngjǐ de lièchē shàng bèi lārù suíjī de zǎochén duìhuà, wǒ gèng qīngxiàng yú bǎ shìxiàn gùdìng zài shūběn shàng.",
+        "vietnameseReading": "ỷ(3) chí(2) trai(4) yỏng(3) chỉ(3) tơ liê(4) chơ(1) sang(4) pây(4) la(1) rú(4) suý(2) chi(1) tơ tảo(3) chân(2) tuy(4) hua(4) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) bả(3) sứ(4) xiên(4) cu(4) tìng(4) trai(4) su(1) pẩn(3) sang(4)",
+        "vietnamese": "Thay vì bị cuốn vào một cuộc trò chuyện ngẫu nhiên vào buổi sáng trên chuyến tàu đông đúc, tôi thích dán mắt vào cuốn sách hơn."
+      }
+    ],
+    "note": "Bài học sử dụng cấu trúc so sánh lựa chọn 与其 A，更倾向于 B để diễn tả việc chủ động lựa chọn phương án bảo vệ không gian cá nhân thay vì cuốn theo các tương tác không cần thiết. Tiếng Anh dùng cụm Rather than ... I prefer ... để tạo hiệu quả tương đương.",
+    "challenge": "Hãy viết hoặc nói một câu bằng cả tiếng Anh và tiếng Trung áp dụng cấu trúc 与其 A，更倾向于 B để từ chối một sự làm phiền không mong muốn vào buổi sáng.",
+    "grammarFocus": "Cấu trúc so sánh lựa chọn 与其 A，更倾向于 B",
+    "vocabulary": [
+      "Rather than · 与其 · Thay vì",
+      "Crowded train · 拥挤的列车 · Tàu đông đúc",
+      "Fixed vision · 固定视线 · Cố định ánh nhìn"
+    ],
+    "wish": "Chúc bạn có một buổi sáng trọn vẹn sự bình yên, tự tay vun đắp cho mình những khoảng không gian tĩnh lặng và kiên định giữa dòng người hối hả.",
+    "nightWish": "Mong rằng khi màn đêm buông xuống, mọi âm ồn ào của thế giới ngoài kia sẽ nhường chỗ cho giấc ngủ sâu êm đềm và khôi phục năng lượng.",
+    "notification": {
+      "english": "I prefer keeping my focus on my book.",
+      "chinese": "我更倾向于把视线固定在书本上。",
+      "vietnamese": "Tôi thích tập trung vào cuốn sách hơn."
+    },
+    "generatedAt": "2026-12-24T22:08:41.093Z",
+    "generator": "gemini-3.5-flash-lite"
   }
 ]
