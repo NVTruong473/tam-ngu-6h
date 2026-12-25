@@ -8770,5 +8770,39 @@
     },
     "generatedAt": "2026-12-24T22:08:41.093Z",
     "generator": "gemini-3.5-flash-lite"
+  },
+  {
+    "id": "lesson-0239",
+    "stage": "B1+ · Diễn đạt linh hoạt",
+    "kind": "message",
+    "title": "Bàn về việc thiết lập ranh giới chú ý trong giờ nghỉ trưa",
+    "context": "Nhắn tin chia sẻ về cách bảo vệ năng lượng cá nhân vào buổi trưa bằng việc khước từ những cuộc trò chuyện vô bổ.",
+    "lines": [
+      {
+        "speaker": "A",
+        "english": "Instead of getting sucked into the noisy cafeteria gossip during lunch, I prefer keeping my headphones on to preserve my focus.",
+        "chinese": "与其在午餐时被卷入嘈杂的食堂八卦，我更倾向于戴着耳机来保持专注。",
+        "pinyin": "Yúqǐ zài wǔcān shí bèi juǎn rù cáozá de shítáng bāguà, wǒ gèng qīngxiàng yú dài zhe ěrjī lái bǎochí zhuānzhù.",
+        "vietnameseReading": "ý(2) chỉ(3) trai(4) uổ(3) can(1) sứ(2) pây(4) choan(3) rú(4) thảo(2) trá(2) tơ sứ(2) tháng(2) bả(1) coa(4) uổ(3) cêng(4) ch'ing(1) xiang(4) ý(2) đai(4) chơ ơ(3) chi(1) lai(2) bả(3) chí(2) chuai(1) chu(4)",
+        "vietnamese": "Thay vì bị cuốn vào những lời bàn tán ồn ào ở căng tin trong giờ ăn trưa, tôi thích đeo tai nghe để duy trì sự tập trung hơn."
+      }
+    ],
+    "note": "Cấu trúc so sánh lựa chọn 与其 A，更倾向于 B dùng để thể hiện sự dịch chuyển nhận thức và hành động sang phương án tối ưu hơn. Trong tiếng Anh dùng Instead of ... I prefer ..., biểu thị sự chủ động thiết lập ranh giới năng lượng cá nhân.",
+    "challenge": "Hãy viết một câu ngắn dùng cấu trúc 与其... 更倾向于... để mô tả cách bạn bảo vệ không gian riêng tư của mình vào giữa trưa.",
+    "grammarFocus": "Cấu trúc so sánh lựa chọn 与其 A，更倾向于 B",
+    "vocabulary": [
+      "cafeteria gossip · 食堂八卦 · tám chuyện ở căng tin",
+      "preserve focus · 保持专注 · duy trì sự tập trung",
+      "headphones on · 戴着耳机 · đeo tai nghe"
+    ],
+    "wish": "Chúc bạn có một buổi trưa thật tĩnh tại và tràn đầy năng lượng sạch để tiếp tục hành trình.",
+    "nightWish": "Khép lại một ngày dài nhiều chọn lựa, mong bạn tìm thấy sự bình yên trọn vẹn trong giấc ngủ sâu.",
+    "notification": {
+      "english": "I prefer keeping my headphones on.",
+      "chinese": "我更倾向于戴着耳机保持专注。",
+      "vietnamese": "Tôi thích đeo tai nghe giữ tập trung."
+    },
+    "generatedAt": "2026-12-25T22:00:54.445Z",
+    "generator": "gemini-3.5-flash-lite"
   }
 ]
